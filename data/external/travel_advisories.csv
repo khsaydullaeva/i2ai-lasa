@@ -1,0 +1,38 @@
+origin,host,year_from,year_to,level,source,confidence
+UNITED STATES,PERU,2017,2018,1,US State Dept (Jan 2018 list: Level 1),medium
+UNITED STATES,PERU,2019,2040,2,US State Dept Level 2 (in place 2023 or earlier),medium
+UNITED STATES,SPAIN,2017,2040,2,US State Dept Level 2 (terrorism),high
+UNITED STATES,FRANCE,2017,2040,2,US State Dept Level 2 (terrorism),high
+UNITED STATES,GERMANY,2017,2040,2,US State Dept Level 2,high
+UNITED STATES,ITALY,2017,2040,2,US State Dept Level 2,high
+UNITED STATES,UNITED KINGDOM,2017,2040,2,US State Dept Level 2,high
+UNITED STATES,NETHERLANDS,2017,2040,2,US State Dept Level 2,high
+UNITED STATES,PORTUGAL,2017,2040,1,US State Dept Level 1,high
+UNITED STATES,GREECE,2017,2040,1,US State Dept Level 1,high
+UNITED STATES,CANADA,2017,2040,1,US State Dept Level 1,high
+UNITED STATES,ARGENTINA,2017,2040,1,US State Dept Level 1,high
+UNITED STATES,BRAZIL,2017,2040,2,US State Dept Level 2,high
+UNITED STATES,CHILE,2017,2018,1,US State Dept Level 1,medium
+UNITED STATES,CHILE,2019,2040,2,US State Dept Level 2 (since 2019 unrest),medium
+UNITED STATES,COLOMBIA,2017,2019,2,US State Dept Level 2 (Jan 2018 list),medium
+UNITED STATES,COLOMBIA,2020,2040,3,US State Dept Level 3 Reconsider travel (since 2021 or earlier),high
+UNITED STATES,ECUADOR,2017,2040,2,US State Dept Level 2,medium
+UNITED STATES,URUGUAY,2017,2018,1,US State Dept Level 1,low
+UNITED STATES,URUGUAY,2019,2040,2,US State Dept Level 2,medium
+UNITED STATES,MEXICO,2017,2040,2,US State Dept Level 2 (country; states vary),high
+UNITED STATES,Guadalajara,2018,2040,3,US State Dept Jalisco state Level 3 Reconsider travel,medium
+UNITED STATES,Cartagena,2017,2040,3,US State Dept Colombia Level 3 (Bolivar not exempt),medium
+CANADA,PERU,2017,2040,2,Global Affairs Canada: high degree of caution,medium
+CANADA,SPAIN,2017,2040,2,Global Affairs Canada: high degree of caution (terrorism),medium
+CANADA,FRANCE,2017,2040,2,Global Affairs Canada: high degree of caution (terrorism),medium
+CANADA,MEXICO,2017,2040,2,Global Affairs Canada: high degree of caution,medium
+CANADA,COLOMBIA,2017,2040,2,Global Affairs Canada: high degree of caution,medium
+CANADA,BRAZIL,2017,2040,2,Global Affairs Canada: high degree of caution,medium
+CANADA,CHILE,2019,2040,2,Global Affairs Canada: high degree of caution,low
+CANADA,UNITED STATES,2025,2040,2,Global Affairs Canada updated US entry advice (Mar 2025),medium
+GERMANY,UNITED STATES,2025,2040,2,German Foreign Office updated US entry advice (Mar 2025),medium
+UNITED KINGDOM,UNITED STATES,2025,2040,2,UK FCDO updated US entry advice (Mar 2025),medium
+DENMARK,UNITED STATES,2025,2040,2,Danish MFA updated US entry advice (Mar 2025),medium
+FINLAND,UNITED STATES,2025,2040,2,Finnish MFA updated US entry advice (Mar 2025),medium
+IRELAND,UNITED STATES,2025,2040,2,Irish DFA updated US entry advice (Mar 2025),medium
+NETHERLANDS,UNITED STATES,2025,2040,2,Dutch MFA updated US entry advice (Mar 2025),medium

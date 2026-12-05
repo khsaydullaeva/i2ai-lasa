@@ -1,0 +1,3287 @@
+country,city,stops,nonstop_share,n_city_airports
+UNITED STATES,Lima,0.4,0.6,1
+CANADA,Lima,0.0,1.0,1
+MEXICO,Lima,0.0,1.0,1
+BRAZIL,Lima,0.0,1.0,1
+CUBA,Lima,0.0,1.0,1
+CHILE,Lima,0.0,1.0,1
+COLOMBIA,Lima,0.0,1.0,1
+ARGENTINA,Lima,0.0,1.0,1
+PERU,Lima,0.0,1.0,1
+ECUADOR,Lima,0.0,1.0,1
+URUGUAY,Lima,0.0,1.0,1
+PUERTO RICO,Lima,1.0,0.0,1
+COSTA RICA,Lima,0.0,1.0,1
+GUATEMALA,Lima,1.0,0.0,1
+VENEZUELA,Lima,0.0,1.0,1
+BOLIVIA,Lima,0.0,1.0,1
+EL SALVADOR,Lima,0.0,1.0,1
+DOMINICAN REPUBLIC,Lima,0.0,1.0,1
+HONDURAS,Lima,1.0,0.0,1
+NICARAGUA,Lima,2.0,0.0,1
+PARAGUAY,Lima,0.0,1.0,1
+PANAMA,Lima,0.0,1.0,1
+JAMAICA,Lima,1.0,0.0,1
+TRINIDAD AND TOBAGO,Lima,1.0,0.0,1
+BARBADOS,Lima,1.0,0.0,1
+HAITI,Lima,1.0,0.0,1
+BAHAMAS,Lima,1.0,0.0,1
+CURACAO,Lima,1.0,0.0,1
+BELIZE,Lima,1.0,0.0,1
+MARTINIQUE,Lima,1.0,0.0,1
+VIRGIN ISLANDS (U.S.),Lima,1.0,0.0,1
+SURINAME,Lima,2.0,0.0,1
+FRENCH GUIANA,Lima,2.0,0.0,1
+BERMUDA,Lima,2.0,0.0,1
+UNITED KINGDOM,Lima,1.0,0.0,1
+SPAIN,Lima,0.0,1.0,1
+GERMANY,Lima,1.0,0.0,1
+FRANCE,Lima,0.0,1.0,1
+SWITZERLAND,Lima,1.0,0.0,1
+NETHERLANDS,Lima,0.0,1.0,1
+ITALY,Lima,1.0,0.0,1
+NORWAY,Lima,1.0,0.0,1
+BELGIUM,Lima,1.0,0.0,1
+PORTUGAL,Lima,1.0,0.0,1
+SWEDEN,Lima,1.0,0.0,1
+DENMARK,Lima,1.0,0.0,1
+IRELAND,Lima,1.0,0.0,1
+POLAND,Lima,1.0,0.0,1
+AUSTRIA,Lima,1.0,0.0,1
+FINLAND,Lima,1.0,0.0,1
+HUNGARY,Lima,1.0,0.0,1
+CZECH REPUBLIC,Lima,1.0,0.0,1
+RUSSIA,Lima,1.0,0.0,1
+ROMANIA,Lima,1.0,0.0,1
+GREECE,Lima,1.0,0.0,1
+ICELAND,Lima,1.0,0.0,1
+CROATIA,Lima,1.0,0.0,1
+SERBIA,Lima,1.0,0.0,1
+BULGARIA,Lima,1.0,0.0,1
+LUXEMBOURG,Lima,1.0,0.0,1
+LITHUANIA,Lima,1.0,0.0,1
+CYPRUS,Lima,1.0,0.0,1
+ESTONIA,Lima,1.0,0.0,1
+ALBANIA,Lima,2.0,0.0,1
+UKRAINE,Lima,1.0,0.0,1
+REUNION,Lima,1.0,0.0,1
+TURKEY,Lima,1.0,0.0,1
+ISRAEL,Lima,1.0,0.0,1
+JAPAN,Lima,1.0,0.0,1
+CHINA,Lima,1.0,0.0,1
+INDIA,Lima,1.0,0.0,1
+SOUTH KOREA,Lima,1.0,0.0,1
+TAIWAN,Lima,1.0,0.0,1
+UNITED ARAB EMIRATES,Lima,1.0,0.0,1
+HONG KONG,Lima,1.0,0.0,1
+MALAYSIA,Lima,1.0,0.0,1
+PHILIPPINES,Lima,1.0,0.0,1
+ARMENIA,Lima,1.0,0.0,1
+IRAQ,Lima,2.0,0.0,1
+INDONESIA,Lima,2.0,0.0,1
+THAILAND,Lima,1.0,0.0,1
+CAMBODIA,Lima,2.0,0.0,1
+QATAR,Lima,1.0,0.0,1
+EAST TIMOR,Lima,2.0,0.0,1
+LEBANON,Lima,1.0,0.0,1
+VIETNAM,Lima,1.0,0.0,1
+GEORGIA,Lima,1.0,0.0,1
+PAKISTAN,Lima,1.0,0.0,1
+SAUDI ARABIA,Lima,1.0,0.0,1
+SINGAPORE,Lima,1.0,0.0,1
+AUSTRALIA,Lima,1.0,0.0,1
+NEW ZEALAND,Lima,1.0,0.0,1
+AMERICAN SAMOA,Lima,2.0,0.0,1
+FRENCH POLYNESIA,Lima,1.0,0.0,1
+GHANA,Lima,1.0,0.0,1
+SOUTH AFRICA,Lima,1.0,0.0,1
+EGYPT,Lima,1.0,0.0,1
+KENYA,Lima,1.0,0.0,1
+MOROCCO,Lima,2.0,0.0,1
+CAMEROON,Lima,1.0,0.0,1
+SENEGAL,Lima,1.0,0.0,1
+CABO VERDE,Lima,1.0,0.0,1
+ALGERIA,Lima,1.0,0.0,1
+NIGERIA,Lima,1.0,0.0,1
+ZAMBIA,Lima,1.0,0.0,1
+MOZAMBIQUE,Lima,2.0,0.0,1
+UNITED STATES,Barcelona,0.6,0.4,2
+CANADA,Barcelona,0.0,1.0,2
+MEXICO,Barcelona,1.0,0.0,2
+BRAZIL,Barcelona,0.0,1.0,2
+CUBA,Barcelona,1.0,0.0,2
+CHILE,Barcelona,1.0,0.0,2
+COLOMBIA,Barcelona,0.0,1.0,2
+ARGENTINA,Barcelona,0.0,1.0,2
+PERU,Barcelona,1.0,0.0,2
+ECUADOR,Barcelona,1.0,0.0,2
+URUGUAY,Barcelona,1.0,0.0,2
+PUERTO RICO,Barcelona,1.0,0.0,2
+COSTA RICA,Barcelona,1.0,0.0,2
+GUATEMALA,Barcelona,1.0,0.0,2
+VENEZUELA,Barcelona,1.0,0.0,2
+BOLIVIA,Barcelona,1.0,0.0,2
+EL SALVADOR,Barcelona,1.0,0.0,2
+DOMINICAN REPUBLIC,Barcelona,1.0,0.0,2
+HONDURAS,Barcelona,1.0,0.0,2
+NICARAGUA,Barcelona,2.0,0.0,2
+PARAGUAY,Barcelona,1.0,0.0,2
+PANAMA,Barcelona,1.0,0.0,2
+JAMAICA,Barcelona,1.0,0.0,2
+TRINIDAD AND TOBAGO,Barcelona,1.0,0.0,2
+BARBADOS,Barcelona,1.0,0.0,2
+HAITI,Barcelona,1.0,0.0,2
+BAHAMAS,Barcelona,1.0,0.0,2
+CURACAO,Barcelona,1.0,0.0,2
+BELIZE,Barcelona,1.0,0.0,2
+MARTINIQUE,Barcelona,1.0,0.0,2
+VIRGIN ISLANDS (U.S.),Barcelona,1.0,0.0,2
+SURINAME,Barcelona,2.0,0.0,2
+FRENCH GUIANA,Barcelona,2.0,0.0,2
+BERMUDA,Barcelona,2.0,0.0,2
+UNITED KINGDOM,Barcelona,0.0,1.0,2
+SPAIN,Barcelona,0.0,1.0,2
+GERMANY,Barcelona,0.0,1.0,2
+FRANCE,Barcelona,0.0,1.0,2
+SWITZERLAND,Barcelona,0.0,1.0,2
+NETHERLANDS,Barcelona,0.0,1.0,2
+ITALY,Barcelona,0.0,1.0,2
+NORWAY,Barcelona,0.0,1.0,2
+BELGIUM,Barcelona,0.0,1.0,2
+PORTUGAL,Barcelona,0.0,1.0,2
+SWEDEN,Barcelona,0.0,1.0,2
+DENMARK,Barcelona,0.0,1.0,2
+IRELAND,Barcelona,0.0,1.0,2
+POLAND,Barcelona,0.0,1.0,2
+AUSTRIA,Barcelona,0.0,1.0,2
+FINLAND,Barcelona,0.0,1.0,2
+HUNGARY,Barcelona,0.0,1.0,2
+CZECH REPUBLIC,Barcelona,0.0,1.0,2
+RUSSIA,Barcelona,0.0,1.0,2
+ROMANIA,Barcelona,0.0,1.0,2
+GREECE,Barcelona,0.0,1.0,2
+ICELAND,Barcelona,1.0,0.0,2
+CROATIA,Barcelona,0.0,1.0,2
+SERBIA,Barcelona,1.0,0.0,2
+BULGARIA,Barcelona,0.0,1.0,2
+LUXEMBOURG,Barcelona,0.0,1.0,2
+LITHUANIA,Barcelona,0.0,1.0,2
+CYPRUS,Barcelona,1.0,0.0,2
+ESTONIA,Barcelona,0.0,1.0,2
+ALBANIA,Barcelona,1.0,0.0,2
+UKRAINE,Barcelona,0.0,1.0,2
+REUNION,Barcelona,1.0,0.0,2
+TURKEY,Barcelona,0.0,1.0,2
+ISRAEL,Barcelona,0.0,1.0,2
+JAPAN,Barcelona,1.0,0.0,2
+CHINA,Barcelona,1.0,0.0,2
+INDIA,Barcelona,1.0,0.0,2
+SOUTH KOREA,Barcelona,1.0,0.0,2
+TAIWAN,Barcelona,1.0,0.0,2
+UNITED ARAB EMIRATES,Barcelona,0.0,1.0,2
+HONG KONG,Barcelona,1.0,0.0,2
+MALAYSIA,Barcelona,1.0,0.0,2
+PHILIPPINES,Barcelona,1.0,0.0,2
+ARMENIA,Barcelona,1.0,0.0,2
+IRAQ,Barcelona,1.0,0.0,2
+INDONESIA,Barcelona,1.0,0.0,2
+THAILAND,Barcelona,1.0,0.0,2
+CAMBODIA,Barcelona,1.0,0.0,2
+QATAR,Barcelona,0.0,1.0,2
+EAST TIMOR,Barcelona,2.0,0.0,2
+LEBANON,Barcelona,1.0,0.0,2
+VIETNAM,Barcelona,1.0,0.0,2
+GEORGIA,Barcelona,1.0,0.0,2
+PAKISTAN,Barcelona,0.0,1.0,2
+SAUDI ARABIA,Barcelona,1.0,0.0,2
+SINGAPORE,Barcelona,0.0,1.0,2
+AUSTRALIA,Barcelona,1.0,0.0,2
+NEW ZEALAND,Barcelona,1.0,0.0,2
+AMERICAN SAMOA,Barcelona,2.0,0.0,2
+FRENCH POLYNESIA,Barcelona,2.0,0.0,2
+GHANA,Barcelona,1.0,0.0,2
+SOUTH AFRICA,Barcelona,1.0,0.0,2
+EGYPT,Barcelona,0.0,1.0,2
+KENYA,Barcelona,1.0,0.0,2
+MOROCCO,Barcelona,2.0,0.0,2
+CAMEROON,Barcelona,1.0,0.0,2
+SENEGAL,Barcelona,0.0,1.0,2
+CABO VERDE,Barcelona,1.0,0.0,2
+ALGERIA,Barcelona,0.0,1.0,2
+NIGERIA,Barcelona,1.0,0.0,2
+ZAMBIA,Barcelona,1.0,0.0,2
+MOZAMBIQUE,Barcelona,1.0,0.0,2
+UNITED STATES,Boston,0.0,1.0,3
+CANADA,Boston,0.0,1.0,3
+MEXICO,Boston,1.0,0.0,3
+BRAZIL,Boston,1.0,0.0,3
+CUBA,Boston,1.0,0.0,3
+CHILE,Boston,1.0,0.0,3
+COLOMBIA,Boston,1.0,0.0,3
+ARGENTINA,Boston,1.0,0.0,3
+PERU,Boston,1.0,0.0,3
+ECUADOR,Boston,1.0,0.0,3
+URUGUAY,Boston,1.0,0.0,3
+PUERTO RICO,Boston,0.0,1.0,3
+COSTA RICA,Boston,1.0,0.0,3
+GUATEMALA,Boston,1.0,0.0,3
+VENEZUELA,Boston,1.0,0.0,3
+BOLIVIA,Boston,1.0,0.0,3
+EL SALVADOR,Boston,1.0,0.0,3
+DOMINICAN REPUBLIC,Boston,0.0,1.0,3
+HONDURAS,Boston,1.0,0.0,3
+NICARAGUA,Boston,2.0,0.0,3
+PARAGUAY,Boston,1.0,0.0,3
+PANAMA,Boston,0.0,1.0,3
+JAMAICA,Boston,1.0,0.0,3
+TRINIDAD AND TOBAGO,Boston,1.0,0.0,3
+BARBADOS,Boston,1.0,0.0,3
+HAITI,Boston,1.0,0.0,3
+BAHAMAS,Boston,0.0,1.0,3
+CURACAO,Boston,1.0,0.0,3
+BELIZE,Boston,1.0,0.0,3
+MARTINIQUE,Boston,1.0,0.0,3
+VIRGIN ISLANDS (U.S.),Boston,0.0,1.0,3
+SURINAME,Boston,2.0,0.0,3
+FRENCH GUIANA,Boston,2.0,0.0,3
+BERMUDA,Boston,2.0,0.0,3
+UNITED KINGDOM,Boston,0.0,1.0,3
+SPAIN,Boston,0.0,1.0,3
+GERMANY,Boston,1.0,0.0,3
+FRANCE,Boston,0.0,1.0,3
+SWITZERLAND,Boston,0.0,1.0,3
+NETHERLANDS,Boston,0.0,1.0,3
+ITALY,Boston,0.0,1.0,3
+NORWAY,Boston,1.0,0.0,3
+BELGIUM,Boston,1.0,0.0,3
+PORTUGAL,Boston,0.0,1.0,3
+SWEDEN,Boston,1.0,0.0,3
+DENMARK,Boston,1.0,0.0,3
+IRELAND,Boston,0.0,1.0,3
+POLAND,Boston,1.0,0.0,3
+AUSTRIA,Boston,1.0,0.0,3
+FINLAND,Boston,1.0,0.0,3
+HUNGARY,Boston,1.0,0.0,3
+CZECH REPUBLIC,Boston,1.0,0.0,3
+RUSSIA,Boston,1.0,0.0,3
+ROMANIA,Boston,1.0,0.0,3
+GREECE,Boston,1.0,0.0,3
+ICELAND,Boston,0.0,1.0,3
+CROATIA,Boston,1.0,0.0,3
+SERBIA,Boston,1.0,0.0,3
+BULGARIA,Boston,1.0,0.0,3
+LUXEMBOURG,Boston,1.0,0.0,3
+LITHUANIA,Boston,1.0,0.0,3
+CYPRUS,Boston,1.0,0.0,3
+ESTONIA,Boston,1.0,0.0,3
+ALBANIA,Boston,1.0,0.0,3
+UKRAINE,Boston,1.0,0.0,3
+REUNION,Boston,1.0,0.0,3
+TURKEY,Boston,1.0,0.0,3
+ISRAEL,Boston,1.0,0.0,3
+JAPAN,Boston,0.0,1.0,3
+CHINA,Boston,1.0,0.0,3
+INDIA,Boston,1.0,0.0,3
+SOUTH KOREA,Boston,1.0,0.0,3
+TAIWAN,Boston,1.0,0.0,3
+UNITED ARAB EMIRATES,Boston,0.0,1.0,3
+HONG KONG,Boston,1.0,0.0,3
+MALAYSIA,Boston,1.0,0.0,3
+PHILIPPINES,Boston,1.0,0.0,3
+ARMENIA,Boston,1.0,0.0,3
+IRAQ,Boston,1.0,0.0,3
+INDONESIA,Boston,1.0,0.0,3
+THAILAND,Boston,1.0,0.0,3
+CAMBODIA,Boston,2.0,0.0,3
+QATAR,Boston,1.0,0.0,3
+EAST TIMOR,Boston,2.0,0.0,3
+LEBANON,Boston,1.0,0.0,3
+VIETNAM,Boston,1.0,0.0,3
+GEORGIA,Boston,1.0,0.0,3
+PAKISTAN,Boston,1.0,0.0,3
+SAUDI ARABIA,Boston,1.0,0.0,3
+SINGAPORE,Boston,1.0,0.0,3
+AUSTRALIA,Boston,1.0,0.0,3
+NEW ZEALAND,Boston,1.0,0.0,3
+AMERICAN SAMOA,Boston,2.0,0.0,3
+FRENCH POLYNESIA,Boston,1.0,0.0,3
+GHANA,Boston,1.0,0.0,3
+SOUTH AFRICA,Boston,1.0,0.0,3
+EGYPT,Boston,1.0,0.0,3
+KENYA,Boston,1.0,0.0,3
+MOROCCO,Boston,2.0,0.0,3
+CAMEROON,Boston,1.0,0.0,3
+SENEGAL,Boston,1.0,0.0,3
+CABO VERDE,Boston,0.0,1.0,3
+ALGERIA,Boston,1.0,0.0,3
+NIGERIA,Boston,1.0,0.0,3
+ZAMBIA,Boston,1.0,0.0,3
+MOZAMBIQUE,Boston,1.0,0.0,3
+UNITED STATES,Guadalajara,0.65,0.35,1
+CANADA,Guadalajara,1.0,0.0,1
+MEXICO,Guadalajara,0.0,1.0,1
+BRAZIL,Guadalajara,1.0,0.0,1
+CUBA,Guadalajara,1.0,0.0,1
+CHILE,Guadalajara,1.0,0.0,1
+COLOMBIA,Guadalajara,1.0,0.0,1
+ARGENTINA,Guadalajara,1.0,0.0,1
+PERU,Guadalajara,1.0,0.0,1
+ECUADOR,Guadalajara,1.0,0.0,1
+URUGUAY,Guadalajara,1.0,0.0,1
+PUERTO RICO,Guadalajara,1.0,0.0,1
+COSTA RICA,Guadalajara,1.0,0.0,1
+GUATEMALA,Guadalajara,1.0,0.0,1
+VENEZUELA,Guadalajara,1.0,0.0,1
+BOLIVIA,Guadalajara,2.0,0.0,1
+EL SALVADOR,Guadalajara,1.0,0.0,1
+DOMINICAN REPUBLIC,Guadalajara,1.0,0.0,1
+HONDURAS,Guadalajara,1.0,0.0,1
+NICARAGUA,Guadalajara,2.0,0.0,1
+PARAGUAY,Guadalajara,1.0,0.0,1
+PANAMA,Guadalajara,0.0,1.0,1
+JAMAICA,Guadalajara,1.0,0.0,1
+TRINIDAD AND TOBAGO,Guadalajara,1.0,0.0,1
+BARBADOS,Guadalajara,2.0,0.0,1
+HAITI,Guadalajara,1.0,0.0,1
+BAHAMAS,Guadalajara,1.0,0.0,1
+CURACAO,Guadalajara,1.0,0.0,1
+BELIZE,Guadalajara,1.0,0.0,1
+MARTINIQUE,Guadalajara,2.0,0.0,1
+VIRGIN ISLANDS (U.S.),Guadalajara,1.0,0.0,1
+SURINAME,Guadalajara,2.0,0.0,1
+FRENCH GUIANA,Guadalajara,2.0,0.0,1
+BERMUDA,Guadalajara,2.0,0.0,1
+UNITED KINGDOM,Guadalajara,1.0,0.0,1
+SPAIN,Guadalajara,1.0,0.0,1
+GERMANY,Guadalajara,1.0,0.0,1
+FRANCE,Guadalajara,1.0,0.0,1
+SWITZERLAND,Guadalajara,1.0,0.0,1
+NETHERLANDS,Guadalajara,1.0,0.0,1
+ITALY,Guadalajara,1.0,0.0,1
+NORWAY,Guadalajara,2.0,0.0,1
+BELGIUM,Guadalajara,1.0,0.0,1
+PORTUGAL,Guadalajara,2.0,0.0,1
+SWEDEN,Guadalajara,1.0,0.0,1
+DENMARK,Guadalajara,1.0,0.0,1
+IRELAND,Guadalajara,1.0,0.0,1
+POLAND,Guadalajara,1.0,0.0,1
+AUSTRIA,Guadalajara,1.0,0.0,1
+FINLAND,Guadalajara,2.0,0.0,1
+HUNGARY,Guadalajara,2.0,0.0,1
+CZECH REPUBLIC,Guadalajara,2.0,0.0,1
+RUSSIA,Guadalajara,1.0,0.0,1
+ROMANIA,Guadalajara,2.0,0.0,1
+GREECE,Guadalajara,2.0,0.0,1
+ICELAND,Guadalajara,2.0,0.0,1
+CROATIA,Guadalajara,2.0,0.0,1
+SERBIA,Guadalajara,2.0,0.0,1
+BULGARIA,Guadalajara,2.0,0.0,1
+LUXEMBOURG,Guadalajara,2.0,0.0,1
+LITHUANIA,Guadalajara,2.0,0.0,1
+CYPRUS,Guadalajara,2.0,0.0,1
+ESTONIA,Guadalajara,2.0,0.0,1
+ALBANIA,Guadalajara,2.0,0.0,1
+UKRAINE,Guadalajara,2.0,0.0,1
+REUNION,Guadalajara,2.0,0.0,1
+TURKEY,Guadalajara,1.0,0.0,1
+ISRAEL,Guadalajara,1.0,0.0,1
+JAPAN,Guadalajara,1.0,0.0,1
+CHINA,Guadalajara,1.0,0.0,1
+INDIA,Guadalajara,1.0,0.0,1
+SOUTH KOREA,Guadalajara,1.0,0.0,1
+TAIWAN,Guadalajara,1.0,0.0,1
+UNITED ARAB EMIRATES,Guadalajara,1.0,0.0,1
+HONG KONG,Guadalajara,1.0,0.0,1
+MALAYSIA,Guadalajara,2.0,0.0,1
+PHILIPPINES,Guadalajara,1.0,0.0,1
+ARMENIA,Guadalajara,2.0,0.0,1
+IRAQ,Guadalajara,2.0,0.0,1
+INDONESIA,Guadalajara,2.0,0.0,1
+THAILAND,Guadalajara,2.0,0.0,1
+CAMBODIA,Guadalajara,2.0,0.0,1
+QATAR,Guadalajara,1.0,0.0,1
+EAST TIMOR,Guadalajara,2.0,0.0,1
+LEBANON,Guadalajara,2.0,0.0,1
+VIETNAM,Guadalajara,2.0,0.0,1
+GEORGIA,Guadalajara,2.0,0.0,1
+PAKISTAN,Guadalajara,2.0,0.0,1
+SAUDI ARABIA,Guadalajara,2.0,0.0,1
+SINGAPORE,Guadalajara,2.0,0.0,1
+AUSTRALIA,Guadalajara,1.0,0.0,1
+NEW ZEALAND,Guadalajara,1.0,0.0,1
+AMERICAN SAMOA,Guadalajara,2.0,0.0,1
+FRENCH POLYNESIA,Guadalajara,1.0,0.0,1
+GHANA,Guadalajara,2.0,0.0,1
+SOUTH AFRICA,Guadalajara,2.0,0.0,1
+EGYPT,Guadalajara,2.0,0.0,1
+KENYA,Guadalajara,2.0,0.0,1
+MOROCCO,Guadalajara,2.0,0.0,1
+CAMEROON,Guadalajara,2.0,0.0,1
+SENEGAL,Guadalajara,2.0,0.0,1
+CABO VERDE,Guadalajara,2.0,0.0,1
+ALGERIA,Guadalajara,2.0,0.0,1
+NIGERIA,Guadalajara,2.0,0.0,1
+ZAMBIA,Guadalajara,2.0,0.0,1
+MOZAMBIQUE,Guadalajara,2.0,0.0,1
+UNITED STATES,Vancouver,0.35,0.65,1
+CANADA,Vancouver,0.0,1.0,1
+MEXICO,Vancouver,0.0,1.0,1
+BRAZIL,Vancouver,1.0,0.0,1
+CUBA,Vancouver,1.0,0.0,1
+CHILE,Vancouver,1.0,0.0,1
+COLOMBIA,Vancouver,1.0,0.0,1
+ARGENTINA,Vancouver,1.0,0.0,1
+PERU,Vancouver,1.0,0.0,1
+ECUADOR,Vancouver,1.0,0.0,1
+URUGUAY,Vancouver,2.0,0.0,1
+PUERTO RICO,Vancouver,1.0,0.0,1
+COSTA RICA,Vancouver,1.0,0.0,1
+GUATEMALA,Vancouver,1.0,0.0,1
+VENEZUELA,Vancouver,1.0,0.0,1
+BOLIVIA,Vancouver,2.0,0.0,1
+EL SALVADOR,Vancouver,1.0,0.0,1
+DOMINICAN REPUBLIC,Vancouver,1.0,0.0,1
+HONDURAS,Vancouver,1.0,0.0,1
+NICARAGUA,Vancouver,2.0,0.0,1
+PARAGUAY,Vancouver,2.0,0.0,1
+PANAMA,Vancouver,1.0,0.0,1
+JAMAICA,Vancouver,1.0,0.0,1
+TRINIDAD AND TOBAGO,Vancouver,1.0,0.0,1
+BARBADOS,Vancouver,1.0,0.0,1
+HAITI,Vancouver,1.0,0.0,1
+BAHAMAS,Vancouver,1.0,0.0,1
+CURACAO,Vancouver,1.0,0.0,1
+BELIZE,Vancouver,1.0,0.0,1
+MARTINIQUE,Vancouver,1.0,0.0,1
+VIRGIN ISLANDS (U.S.),Vancouver,1.0,0.0,1
+SURINAME,Vancouver,2.0,0.0,1
+FRENCH GUIANA,Vancouver,2.0,0.0,1
+BERMUDA,Vancouver,2.0,0.0,1
+UNITED KINGDOM,Vancouver,0.0,1.0,1
+SPAIN,Vancouver,1.0,0.0,1
+GERMANY,Vancouver,1.0,0.0,1
+FRANCE,Vancouver,1.0,0.0,1
+SWITZERLAND,Vancouver,1.0,0.0,1
+NETHERLANDS,Vancouver,0.0,1.0,1
+ITALY,Vancouver,1.0,0.0,1
+NORWAY,Vancouver,1.0,0.0,1
+BELGIUM,Vancouver,1.0,0.0,1
+PORTUGAL,Vancouver,1.0,0.0,1
+SWEDEN,Vancouver,1.0,0.0,1
+DENMARK,Vancouver,1.0,0.0,1
+IRELAND,Vancouver,1.0,0.0,1
+POLAND,Vancouver,1.0,0.0,1
+AUSTRIA,Vancouver,1.0,0.0,1
+FINLAND,Vancouver,1.0,0.0,1
+HUNGARY,Vancouver,1.0,0.0,1
+CZECH REPUBLIC,Vancouver,1.0,0.0,1
+RUSSIA,Vancouver,1.0,0.0,1
+ROMANIA,Vancouver,1.0,0.0,1
+GREECE,Vancouver,1.0,0.0,1
+ICELAND,Vancouver,1.0,0.0,1
+CROATIA,Vancouver,1.0,0.0,1
+SERBIA,Vancouver,1.0,0.0,1
+BULGARIA,Vancouver,1.0,0.0,1
+LUXEMBOURG,Vancouver,1.0,0.0,1
+LITHUANIA,Vancouver,1.0,0.0,1
+CYPRUS,Vancouver,1.0,0.0,1
+ESTONIA,Vancouver,1.0,0.0,1
+ALBANIA,Vancouver,1.0,0.0,1
+UKRAINE,Vancouver,1.0,0.0,1
+REUNION,Vancouver,2.0,0.0,1
+TURKEY,Vancouver,1.0,0.0,1
+ISRAEL,Vancouver,1.0,0.0,1
+JAPAN,Vancouver,0.0,1.0,1
+CHINA,Vancouver,0.0,1.0,1
+INDIA,Vancouver,1.0,0.0,1
+SOUTH KOREA,Vancouver,0.0,1.0,1
+TAIWAN,Vancouver,0.0,1.0,1
+UNITED ARAB EMIRATES,Vancouver,1.0,0.0,1
+HONG KONG,Vancouver,0.0,1.0,1
+MALAYSIA,Vancouver,1.0,0.0,1
+PHILIPPINES,Vancouver,0.0,1.0,1
+ARMENIA,Vancouver,2.0,0.0,1
+IRAQ,Vancouver,2.0,0.0,1
+INDONESIA,Vancouver,1.0,0.0,1
+THAILAND,Vancouver,1.0,0.0,1
+CAMBODIA,Vancouver,1.0,0.0,1
+QATAR,Vancouver,1.0,0.0,1
+EAST TIMOR,Vancouver,2.0,0.0,1
+LEBANON,Vancouver,1.0,0.0,1
+VIETNAM,Vancouver,1.0,0.0,1
+GEORGIA,Vancouver,1.0,0.0,1
+PAKISTAN,Vancouver,1.0,0.0,1
+SAUDI ARABIA,Vancouver,1.0,0.0,1
+SINGAPORE,Vancouver,1.0,0.0,1
+AUSTRALIA,Vancouver,0.0,1.0,1
+NEW ZEALAND,Vancouver,0.0,1.0,1
+AMERICAN SAMOA,Vancouver,2.0,0.0,1
+FRENCH POLYNESIA,Vancouver,1.0,0.0,1
+GHANA,Vancouver,1.0,0.0,1
+SOUTH AFRICA,Vancouver,1.0,0.0,1
+EGYPT,Vancouver,1.0,0.0,1
+KENYA,Vancouver,1.0,0.0,1
+MOROCCO,Vancouver,2.0,0.0,1
+CAMEROON,Vancouver,2.0,0.0,1
+SENEGAL,Vancouver,1.0,0.0,1
+CABO VERDE,Vancouver,2.0,0.0,1
+ALGERIA,Vancouver,1.0,0.0,1
+NIGERIA,Vancouver,1.0,0.0,1
+ZAMBIA,Vancouver,1.0,0.0,1
+MOZAMBIQUE,Vancouver,2.0,0.0,1
+UNITED STATES,Bogota,0.45,0.55,1
+CANADA,Bogota,0.0,1.0,1
+MEXICO,Bogota,0.0,1.0,1
+BRAZIL,Bogota,0.0,1.0,1
+CUBA,Bogota,0.0,1.0,1
+CHILE,Bogota,0.0,1.0,1
+COLOMBIA,Bogota,0.0,1.0,1
+ARGENTINA,Bogota,0.0,1.0,1
+PERU,Bogota,0.0,1.0,1
+ECUADOR,Bogota,0.0,1.0,1
+URUGUAY,Bogota,1.0,0.0,1
+PUERTO RICO,Bogota,0.0,1.0,1
+COSTA RICA,Bogota,0.0,1.0,1
+GUATEMALA,Bogota,0.0,1.0,1
+VENEZUELA,Bogota,0.0,1.0,1
+BOLIVIA,Bogota,0.0,1.0,1
+EL SALVADOR,Bogota,0.0,1.0,1
+DOMINICAN REPUBLIC,Bogota,0.0,1.0,1
+HONDURAS,Bogota,1.0,0.0,1
+NICARAGUA,Bogota,2.0,0.0,1
+PARAGUAY,Bogota,1.0,0.0,1
+PANAMA,Bogota,0.0,1.0,1
+JAMAICA,Bogota,1.0,0.0,1
+TRINIDAD AND TOBAGO,Bogota,1.0,0.0,1
+BARBADOS,Bogota,1.0,0.0,1
+HAITI,Bogota,1.0,0.0,1
+BAHAMAS,Bogota,1.0,0.0,1
+CURACAO,Bogota,0.0,1.0,1
+BELIZE,Bogota,1.0,0.0,1
+MARTINIQUE,Bogota,1.0,0.0,1
+VIRGIN ISLANDS (U.S.),Bogota,1.0,0.0,1
+SURINAME,Bogota,2.0,0.0,1
+FRENCH GUIANA,Bogota,2.0,0.0,1
+BERMUDA,Bogota,2.0,0.0,1
+UNITED KINGDOM,Bogota,1.0,0.0,1
+SPAIN,Bogota,0.0,1.0,1
+GERMANY,Bogota,1.0,0.0,1
+FRANCE,Bogota,0.0,1.0,1
+SWITZERLAND,Bogota,1.0,0.0,1
+NETHERLANDS,Bogota,1.0,0.0,1
+ITALY,Bogota,1.0,0.0,1
+NORWAY,Bogota,1.0,0.0,1
+BELGIUM,Bogota,1.0,0.0,1
+PORTUGAL,Bogota,1.0,0.0,1
+SWEDEN,Bogota,1.0,0.0,1
+DENMARK,Bogota,1.0,0.0,1
+IRELAND,Bogota,1.0,0.0,1
+POLAND,Bogota,1.0,0.0,1
+AUSTRIA,Bogota,1.0,0.0,1
+FINLAND,Bogota,1.0,0.0,1
+HUNGARY,Bogota,1.0,0.0,1
+CZECH REPUBLIC,Bogota,1.0,0.0,1
+RUSSIA,Bogota,1.0,0.0,1
+ROMANIA,Bogota,1.0,0.0,1
+GREECE,Bogota,1.0,0.0,1
+ICELAND,Bogota,1.0,0.0,1
+CROATIA,Bogota,1.0,0.0,1
+SERBIA,Bogota,1.0,0.0,1
+BULGARIA,Bogota,1.0,0.0,1
+LUXEMBOURG,Bogota,1.0,0.0,1
+LITHUANIA,Bogota,1.0,0.0,1
+CYPRUS,Bogota,1.0,0.0,1
+ESTONIA,Bogota,1.0,0.0,1
+ALBANIA,Bogota,1.0,0.0,1
+UKRAINE,Bogota,1.0,0.0,1
+REUNION,Bogota,1.0,0.0,1
+TURKEY,Bogota,1.0,0.0,1
+ISRAEL,Bogota,1.0,0.0,1
+JAPAN,Bogota,1.0,0.0,1
+CHINA,Bogota,1.0,0.0,1
+INDIA,Bogota,1.0,0.0,1
+SOUTH KOREA,Bogota,1.0,0.0,1
+TAIWAN,Bogota,1.0,0.0,1
+UNITED ARAB EMIRATES,Bogota,1.0,0.0,1
+HONG KONG,Bogota,1.0,0.0,1
+MALAYSIA,Bogota,1.0,0.0,1
+PHILIPPINES,Bogota,2.0,0.0,1
+ARMENIA,Bogota,1.0,0.0,1
+IRAQ,Bogota,2.0,0.0,1
+INDONESIA,Bogota,2.0,0.0,1
+THAILAND,Bogota,1.0,0.0,1
+CAMBODIA,Bogota,2.0,0.0,1
+QATAR,Bogota,1.0,0.0,1
+EAST TIMOR,Bogota,2.0,0.0,1
+LEBANON,Bogota,1.0,0.0,1
+VIETNAM,Bogota,1.0,0.0,1
+GEORGIA,Bogota,1.0,0.0,1
+PAKISTAN,Bogota,1.0,0.0,1
+SAUDI ARABIA,Bogota,1.0,0.0,1
+SINGAPORE,Bogota,1.0,0.0,1
+AUSTRALIA,Bogota,1.0,0.0,1
+NEW ZEALAND,Bogota,1.0,0.0,1
+AMERICAN SAMOA,Bogota,2.0,0.0,1
+FRENCH POLYNESIA,Bogota,2.0,0.0,1
+GHANA,Bogota,1.0,0.0,1
+SOUTH AFRICA,Bogota,2.0,0.0,1
+EGYPT,Bogota,1.0,0.0,1
+KENYA,Bogota,1.0,0.0,1
+MOROCCO,Bogota,2.0,0.0,1
+CAMEROON,Bogota,1.0,0.0,1
+SENEGAL,Bogota,1.0,0.0,1
+CABO VERDE,Bogota,1.0,0.0,1
+ALGERIA,Bogota,1.0,0.0,1
+NIGERIA,Bogota,1.0,0.0,1
+ZAMBIA,Bogota,2.0,0.0,1
+MOZAMBIQUE,Bogota,2.0,0.0,1
+UNITED STATES,San Francisco,0.0,1.0,3
+CANADA,San Francisco,0.0,1.0,3
+MEXICO,San Francisco,0.0,1.0,3
+BRAZIL,San Francisco,1.0,0.0,3
+CUBA,San Francisco,1.0,0.0,3
+CHILE,San Francisco,1.0,0.0,3
+COLOMBIA,San Francisco,1.0,0.0,3
+ARGENTINA,San Francisco,1.0,0.0,3
+PERU,San Francisco,1.0,0.0,3
+ECUADOR,San Francisco,1.0,0.0,3
+URUGUAY,San Francisco,1.0,0.0,3
+PUERTO RICO,San Francisco,1.0,0.0,3
+COSTA RICA,San Francisco,1.0,0.0,3
+GUATEMALA,San Francisco,1.0,0.0,3
+VENEZUELA,San Francisco,1.0,0.0,3
+BOLIVIA,San Francisco,1.0,0.0,3
+EL SALVADOR,San Francisco,0.0,1.0,3
+DOMINICAN REPUBLIC,San Francisco,1.0,0.0,3
+HONDURAS,San Francisco,1.0,0.0,3
+NICARAGUA,San Francisco,2.0,0.0,3
+PARAGUAY,San Francisco,1.0,0.0,3
+PANAMA,San Francisco,1.0,0.0,3
+JAMAICA,San Francisco,1.0,0.0,3
+TRINIDAD AND TOBAGO,San Francisco,1.0,0.0,3
+BARBADOS,San Francisco,1.0,0.0,3
+HAITI,San Francisco,1.0,0.0,3
+BAHAMAS,San Francisco,1.0,0.0,3
+CURACAO,San Francisco,1.0,0.0,3
+BELIZE,San Francisco,1.0,0.0,3
+MARTINIQUE,San Francisco,1.0,0.0,3
+VIRGIN ISLANDS (U.S.),San Francisco,1.0,0.0,3
+SURINAME,San Francisco,2.0,0.0,3
+FRENCH GUIANA,San Francisco,2.0,0.0,3
+BERMUDA,San Francisco,2.0,0.0,3
+UNITED KINGDOM,San Francisco,0.0,1.0,3
+SPAIN,San Francisco,1.0,0.0,3
+GERMANY,San Francisco,1.0,0.0,3
+FRANCE,San Francisco,0.0,1.0,3
+SWITZERLAND,San Francisco,0.0,1.0,3
+NETHERLANDS,San Francisco,0.0,1.0,3
+ITALY,San Francisco,1.0,0.0,3
+NORWAY,San Francisco,1.0,0.0,3
+BELGIUM,San Francisco,1.0,0.0,3
+PORTUGAL,San Francisco,1.0,0.0,3
+SWEDEN,San Francisco,0.0,1.0,3
+DENMARK,San Francisco,0.0,1.0,3
+IRELAND,San Francisco,0.0,1.0,3
+POLAND,San Francisco,1.0,0.0,3
+AUSTRIA,San Francisco,1.0,0.0,3
+FINLAND,San Francisco,1.0,0.0,3
+HUNGARY,San Francisco,1.0,0.0,3
+CZECH REPUBLIC,San Francisco,1.0,0.0,3
+RUSSIA,San Francisco,1.0,0.0,3
+ROMANIA,San Francisco,1.0,0.0,3
+GREECE,San Francisco,1.0,0.0,3
+ICELAND,San Francisco,1.0,0.0,3
+CROATIA,San Francisco,1.0,0.0,3
+SERBIA,San Francisco,1.0,0.0,3
+BULGARIA,San Francisco,1.0,0.0,3
+LUXEMBOURG,San Francisco,1.0,0.0,3
+LITHUANIA,San Francisco,1.0,0.0,3
+CYPRUS,San Francisco,1.0,0.0,3
+ESTONIA,San Francisco,1.0,0.0,3
+ALBANIA,San Francisco,1.0,0.0,3
+UKRAINE,San Francisco,1.0,0.0,3
+REUNION,San Francisco,1.0,0.0,3
+TURKEY,San Francisco,1.0,0.0,3
+ISRAEL,San Francisco,1.0,0.0,3
+JAPAN,San Francisco,0.0,1.0,3
+CHINA,San Francisco,0.0,1.0,3
+INDIA,San Francisco,1.0,0.0,3
+SOUTH KOREA,San Francisco,0.0,1.0,3
+TAIWAN,San Francisco,0.0,1.0,3
+UNITED ARAB EMIRATES,San Francisco,0.0,1.0,3
+HONG KONG,San Francisco,0.0,1.0,3
+MALAYSIA,San Francisco,1.0,0.0,3
+PHILIPPINES,San Francisco,0.0,1.0,3
+ARMENIA,San Francisco,1.0,0.0,3
+IRAQ,San Francisco,1.0,0.0,3
+INDONESIA,San Francisco,1.0,0.0,3
+THAILAND,San Francisco,1.0,0.0,3
+CAMBODIA,San Francisco,1.0,0.0,3
+QATAR,San Francisco,1.0,0.0,3
+EAST TIMOR,San Francisco,2.0,0.0,3
+LEBANON,San Francisco,1.0,0.0,3
+VIETNAM,San Francisco,1.0,0.0,3
+GEORGIA,San Francisco,1.0,0.0,3
+PAKISTAN,San Francisco,1.0,0.0,3
+SAUDI ARABIA,San Francisco,1.0,0.0,3
+SINGAPORE,San Francisco,1.0,0.0,3
+AUSTRALIA,San Francisco,0.0,1.0,3
+NEW ZEALAND,San Francisco,0.0,1.0,3
+AMERICAN SAMOA,San Francisco,2.0,0.0,3
+FRENCH POLYNESIA,San Francisco,1.0,0.0,3
+GHANA,San Francisco,1.0,0.0,3
+SOUTH AFRICA,San Francisco,1.0,0.0,3
+EGYPT,San Francisco,1.0,0.0,3
+KENYA,San Francisco,1.0,0.0,3
+MOROCCO,San Francisco,2.0,0.0,3
+CAMEROON,San Francisco,1.0,0.0,3
+SENEGAL,San Francisco,1.0,0.0,3
+CABO VERDE,San Francisco,1.0,0.0,3
+ALGERIA,San Francisco,1.0,0.0,3
+NIGERIA,San Francisco,1.0,0.0,3
+ZAMBIA,San Francisco,1.0,0.0,3
+MOZAMBIQUE,San Francisco,2.0,0.0,3
+UNITED STATES,Paris,0.1,0.9,3
+CANADA,Paris,0.0,1.0,3
+MEXICO,Paris,0.0,1.0,3
+BRAZIL,Paris,0.0,1.0,3
+CUBA,Paris,0.0,1.0,3
+CHILE,Paris,0.0,1.0,3
+COLOMBIA,Paris,0.0,1.0,3
+ARGENTINA,Paris,0.0,1.0,3
+PERU,Paris,0.0,1.0,3
+ECUADOR,Paris,1.0,0.0,3
+URUGUAY,Paris,1.0,0.0,3
+PUERTO RICO,Paris,1.0,0.0,3
+COSTA RICA,Paris,1.0,0.0,3
+GUATEMALA,Paris,1.0,0.0,3
+VENEZUELA,Paris,0.0,1.0,3
+BOLIVIA,Paris,1.0,0.0,3
+EL SALVADOR,Paris,1.0,0.0,3
+DOMINICAN REPUBLIC,Paris,0.0,1.0,3
+HONDURAS,Paris,1.0,0.0,3
+NICARAGUA,Paris,2.0,0.0,3
+PARAGUAY,Paris,1.0,0.0,3
+PANAMA,Paris,0.0,1.0,3
+JAMAICA,Paris,1.0,0.0,3
+TRINIDAD AND TOBAGO,Paris,1.0,0.0,3
+BARBADOS,Paris,1.0,0.0,3
+HAITI,Paris,0.0,1.0,3
+BAHAMAS,Paris,1.0,0.0,3
+CURACAO,Paris,1.0,0.0,3
+BELIZE,Paris,1.0,0.0,3
+MARTINIQUE,Paris,0.0,1.0,3
+VIRGIN ISLANDS (U.S.),Paris,1.0,0.0,3
+SURINAME,Paris,2.0,0.0,3
+FRENCH GUIANA,Paris,2.0,0.0,3
+BERMUDA,Paris,2.0,0.0,3
+UNITED KINGDOM,Paris,0.0,1.0,3
+SPAIN,Paris,0.0,1.0,3
+GERMANY,Paris,0.0,1.0,3
+FRANCE,Paris,0.0,1.0,3
+SWITZERLAND,Paris,0.0,1.0,3
+NETHERLANDS,Paris,0.0,1.0,3
+ITALY,Paris,0.0,1.0,3
+NORWAY,Paris,0.0,1.0,3
+BELGIUM,Paris,0.0,1.0,3
+PORTUGAL,Paris,0.0,1.0,3
+SWEDEN,Paris,0.0,1.0,3
+DENMARK,Paris,0.0,1.0,3
+IRELAND,Paris,0.0,1.0,3
+POLAND,Paris,0.0,1.0,3
+AUSTRIA,Paris,0.0,1.0,3
+FINLAND,Paris,0.0,1.0,3
+HUNGARY,Paris,0.0,1.0,3
+CZECH REPUBLIC,Paris,0.0,1.0,3
+RUSSIA,Paris,0.0,1.0,3
+ROMANIA,Paris,0.0,1.0,3
+GREECE,Paris,0.0,1.0,3
+ICELAND,Paris,0.0,1.0,3
+CROATIA,Paris,0.0,1.0,3
+SERBIA,Paris,0.0,1.0,3
+BULGARIA,Paris,0.0,1.0,3
+LUXEMBOURG,Paris,0.0,1.0,3
+LITHUANIA,Paris,0.0,1.0,3
+CYPRUS,Paris,0.0,1.0,3
+ESTONIA,Paris,1.0,0.0,3
+ALBANIA,Paris,1.0,0.0,3
+UKRAINE,Paris,0.0,1.0,3
+REUNION,Paris,0.0,1.0,3
+TURKEY,Paris,0.0,1.0,3
+ISRAEL,Paris,0.0,1.0,3
+JAPAN,Paris,0.0,1.0,3
+CHINA,Paris,0.0,1.0,3
+INDIA,Paris,0.0,1.0,3
+SOUTH KOREA,Paris,0.0,1.0,3
+TAIWAN,Paris,0.0,1.0,3
+UNITED ARAB EMIRATES,Paris,0.0,1.0,3
+HONG KONG,Paris,0.0,1.0,3
+MALAYSIA,Paris,0.0,1.0,3
+PHILIPPINES,Paris,1.0,0.0,3
+ARMENIA,Paris,0.0,1.0,3
+IRAQ,Paris,1.0,0.0,3
+INDONESIA,Paris,1.0,0.0,3
+THAILAND,Paris,0.0,1.0,3
+CAMBODIA,Paris,1.0,0.0,3
+QATAR,Paris,0.0,1.0,3
+EAST TIMOR,Paris,2.0,0.0,3
+LEBANON,Paris,0.0,1.0,3
+VIETNAM,Paris,0.0,1.0,3
+GEORGIA,Paris,0.0,1.0,3
+PAKISTAN,Paris,0.0,1.0,3
+SAUDI ARABIA,Paris,0.0,1.0,3
+SINGAPORE,Paris,0.0,1.0,3
+AUSTRALIA,Paris,1.0,0.0,3
+NEW ZEALAND,Paris,1.0,0.0,3
+AMERICAN SAMOA,Paris,2.0,0.0,3
+FRENCH POLYNESIA,Paris,1.0,0.0,3
+GHANA,Paris,1.0,0.0,3
+SOUTH AFRICA,Paris,1.0,0.0,3
+EGYPT,Paris,0.0,1.0,3
+KENYA,Paris,0.0,1.0,3
+MOROCCO,Paris,2.0,0.0,3
+CAMEROON,Paris,0.0,1.0,3
+SENEGAL,Paris,0.0,1.0,3
+CABO VERDE,Paris,0.0,1.0,3
+ALGERIA,Paris,0.0,1.0,3
+NIGERIA,Paris,0.0,1.0,3
+ZAMBIA,Paris,1.0,0.0,3
+MOZAMBIQUE,Paris,1.0,0.0,3
+UNITED STATES,Mexico City,0.0,1.0,2
+CANADA,Mexico City,0.0,1.0,2
+MEXICO,Mexico City,0.0,1.0,2
+BRAZIL,Mexico City,0.0,1.0,2
+CUBA,Mexico City,0.0,1.0,2
+CHILE,Mexico City,0.0,1.0,2
+COLOMBIA,Mexico City,0.0,1.0,2
+ARGENTINA,Mexico City,0.0,1.0,2
+PERU,Mexico City,0.0,1.0,2
+ECUADOR,Mexico City,0.0,1.0,2
+URUGUAY,Mexico City,1.0,0.0,2
+PUERTO RICO,Mexico City,1.0,0.0,2
+COSTA RICA,Mexico City,0.0,1.0,2
+GUATEMALA,Mexico City,0.0,1.0,2
+VENEZUELA,Mexico City,0.0,1.0,2
+BOLIVIA,Mexico City,1.0,0.0,2
+EL SALVADOR,Mexico City,0.0,1.0,2
+DOMINICAN REPUBLIC,Mexico City,1.0,0.0,2
+HONDURAS,Mexico City,1.0,0.0,2
+NICARAGUA,Mexico City,2.0,0.0,2
+PARAGUAY,Mexico City,1.0,0.0,2
+PANAMA,Mexico City,0.0,1.0,2
+JAMAICA,Mexico City,1.0,0.0,2
+TRINIDAD AND TOBAGO,Mexico City,1.0,0.0,2
+BARBADOS,Mexico City,1.0,0.0,2
+HAITI,Mexico City,1.0,0.0,2
+BAHAMAS,Mexico City,1.0,0.0,2
+CURACAO,Mexico City,1.0,0.0,2
+BELIZE,Mexico City,1.0,0.0,2
+MARTINIQUE,Mexico City,1.0,0.0,2
+VIRGIN ISLANDS (U.S.),Mexico City,1.0,0.0,2
+SURINAME,Mexico City,2.0,0.0,2
+FRENCH GUIANA,Mexico City,2.0,0.0,2
+BERMUDA,Mexico City,2.0,0.0,2
+UNITED KINGDOM,Mexico City,0.0,1.0,2
+SPAIN,Mexico City,0.0,1.0,2
+GERMANY,Mexico City,1.0,0.0,2
+FRANCE,Mexico City,0.0,1.0,2
+SWITZERLAND,Mexico City,1.0,0.0,2
+NETHERLANDS,Mexico City,0.0,1.0,2
+ITALY,Mexico City,1.0,0.0,2
+NORWAY,Mexico City,1.0,0.0,2
+BELGIUM,Mexico City,1.0,0.0,2
+PORTUGAL,Mexico City,1.0,0.0,2
+SWEDEN,Mexico City,1.0,0.0,2
+DENMARK,Mexico City,1.0,0.0,2
+IRELAND,Mexico City,1.0,0.0,2
+POLAND,Mexico City,1.0,0.0,2
+AUSTRIA,Mexico City,1.0,0.0,2
+FINLAND,Mexico City,1.0,0.0,2
+HUNGARY,Mexico City,1.0,0.0,2
+CZECH REPUBLIC,Mexico City,1.0,0.0,2
+RUSSIA,Mexico City,1.0,0.0,2
+ROMANIA,Mexico City,1.0,0.0,2
+GREECE,Mexico City,1.0,0.0,2
+ICELAND,Mexico City,1.0,0.0,2
+CROATIA,Mexico City,1.0,0.0,2
+SERBIA,Mexico City,1.0,0.0,2
+BULGARIA,Mexico City,1.0,0.0,2
+LUXEMBOURG,Mexico City,1.0,0.0,2
+LITHUANIA,Mexico City,1.0,0.0,2
+CYPRUS,Mexico City,1.0,0.0,2
+ESTONIA,Mexico City,1.0,0.0,2
+ALBANIA,Mexico City,1.0,0.0,2
+UKRAINE,Mexico City,1.0,0.0,2
+REUNION,Mexico City,1.0,0.0,2
+TURKEY,Mexico City,1.0,0.0,2
+ISRAEL,Mexico City,1.0,0.0,2
+JAPAN,Mexico City,0.0,1.0,2
+CHINA,Mexico City,1.0,0.0,2
+INDIA,Mexico City,1.0,0.0,2
+SOUTH KOREA,Mexico City,1.0,0.0,2
+TAIWAN,Mexico City,1.0,0.0,2
+UNITED ARAB EMIRATES,Mexico City,1.0,0.0,2
+HONG KONG,Mexico City,1.0,0.0,2
+MALAYSIA,Mexico City,1.0,0.0,2
+PHILIPPINES,Mexico City,1.0,0.0,2
+ARMENIA,Mexico City,1.0,0.0,2
+IRAQ,Mexico City,2.0,0.0,2
+INDONESIA,Mexico City,1.0,0.0,2
+THAILAND,Mexico City,1.0,0.0,2
+CAMBODIA,Mexico City,2.0,0.0,2
+QATAR,Mexico City,1.0,0.0,2
+EAST TIMOR,Mexico City,2.0,0.0,2
+LEBANON,Mexico City,1.0,0.0,2
+VIETNAM,Mexico City,1.0,0.0,2
+GEORGIA,Mexico City,1.0,0.0,2
+PAKISTAN,Mexico City,1.0,0.0,2
+SAUDI ARABIA,Mexico City,1.0,0.0,2
+SINGAPORE,Mexico City,1.0,0.0,2
+AUSTRALIA,Mexico City,1.0,0.0,2
+NEW ZEALAND,Mexico City,1.0,0.0,2
+AMERICAN SAMOA,Mexico City,2.0,0.0,2
+FRENCH POLYNESIA,Mexico City,1.0,0.0,2
+GHANA,Mexico City,1.0,0.0,2
+SOUTH AFRICA,Mexico City,1.0,0.0,2
+EGYPT,Mexico City,1.0,0.0,2
+KENYA,Mexico City,1.0,0.0,2
+MOROCCO,Mexico City,2.0,0.0,2
+CAMEROON,Mexico City,1.0,0.0,2
+SENEGAL,Mexico City,1.0,0.0,2
+CABO VERDE,Mexico City,1.0,0.0,2
+ALGERIA,Mexico City,1.0,0.0,2
+NIGERIA,Mexico City,1.0,0.0,2
+ZAMBIA,Mexico City,1.0,0.0,2
+MOZAMBIQUE,Mexico City,2.0,0.0,2
+UNITED STATES,Santiago,0.6,0.4,1
+CANADA,Santiago,0.0,1.0,1
+MEXICO,Santiago,0.0,1.0,1
+BRAZIL,Santiago,0.0,1.0,1
+CUBA,Santiago,1.0,0.0,1
+CHILE,Santiago,0.0,1.0,1
+COLOMBIA,Santiago,0.0,1.0,1
+ARGENTINA,Santiago,0.0,1.0,1
+PERU,Santiago,0.0,1.0,1
+ECUADOR,Santiago,0.0,1.0,1
+URUGUAY,Santiago,0.0,1.0,1
+PUERTO RICO,Santiago,1.0,0.0,1
+COSTA RICA,Santiago,1.0,0.0,1
+GUATEMALA,Santiago,1.0,0.0,1
+VENEZUELA,Santiago,0.0,1.0,1
+BOLIVIA,Santiago,1.0,0.0,1
+EL SALVADOR,Santiago,1.0,0.0,1
+DOMINICAN REPUBLIC,Santiago,1.0,0.0,1
+HONDURAS,Santiago,1.0,0.0,1
+NICARAGUA,Santiago,2.0,0.0,1
+PARAGUAY,Santiago,0.0,1.0,1
+PANAMA,Santiago,0.0,1.0,1
+JAMAICA,Santiago,1.0,0.0,1
+TRINIDAD AND TOBAGO,Santiago,1.0,0.0,1
+BARBADOS,Santiago,1.0,0.0,1
+HAITI,Santiago,1.0,0.0,1
+BAHAMAS,Santiago,1.0,0.0,1
+CURACAO,Santiago,1.0,0.0,1
+BELIZE,Santiago,1.0,0.0,1
+MARTINIQUE,Santiago,1.0,0.0,1
+VIRGIN ISLANDS (U.S.),Santiago,1.0,0.0,1
+SURINAME,Santiago,2.0,0.0,1
+FRENCH GUIANA,Santiago,2.0,0.0,1
+BERMUDA,Santiago,2.0,0.0,1
+UNITED KINGDOM,Santiago,1.0,0.0,1
+SPAIN,Santiago,0.0,1.0,1
+GERMANY,Santiago,1.0,0.0,1
+FRANCE,Santiago,0.0,1.0,1
+SWITZERLAND,Santiago,1.0,0.0,1
+NETHERLANDS,Santiago,1.0,0.0,1
+ITALY,Santiago,1.0,0.0,1
+NORWAY,Santiago,1.0,0.0,1
+BELGIUM,Santiago,1.0,0.0,1
+PORTUGAL,Santiago,1.0,0.0,1
+SWEDEN,Santiago,1.0,0.0,1
+DENMARK,Santiago,1.0,0.0,1
+IRELAND,Santiago,1.0,0.0,1
+POLAND,Santiago,1.0,0.0,1
+AUSTRIA,Santiago,1.0,0.0,1
+FINLAND,Santiago,1.0,0.0,1
+HUNGARY,Santiago,1.0,0.0,1
+CZECH REPUBLIC,Santiago,1.0,0.0,1
+RUSSIA,Santiago,1.0,0.0,1
+ROMANIA,Santiago,1.0,0.0,1
+GREECE,Santiago,1.0,0.0,1
+ICELAND,Santiago,1.0,0.0,1
+CROATIA,Santiago,1.0,0.0,1
+SERBIA,Santiago,1.0,0.0,1
+BULGARIA,Santiago,1.0,0.0,1
+LUXEMBOURG,Santiago,1.0,0.0,1
+LITHUANIA,Santiago,1.0,0.0,1
+CYPRUS,Santiago,1.0,0.0,1
+ESTONIA,Santiago,2.0,0.0,1
+ALBANIA,Santiago,2.0,0.0,1
+UKRAINE,Santiago,1.0,0.0,1
+REUNION,Santiago,1.0,0.0,1
+TURKEY,Santiago,1.0,0.0,1
+ISRAEL,Santiago,1.0,0.0,1
+JAPAN,Santiago,1.0,0.0,1
+CHINA,Santiago,1.0,0.0,1
+INDIA,Santiago,1.0,0.0,1
+SOUTH KOREA,Santiago,1.0,0.0,1
+TAIWAN,Santiago,1.0,0.0,1
+UNITED ARAB EMIRATES,Santiago,1.0,0.0,1
+HONG KONG,Santiago,1.0,0.0,1
+MALAYSIA,Santiago,1.0,0.0,1
+PHILIPPINES,Santiago,1.0,0.0,1
+ARMENIA,Santiago,1.0,0.0,1
+IRAQ,Santiago,2.0,0.0,1
+INDONESIA,Santiago,1.0,0.0,1
+THAILAND,Santiago,1.0,0.0,1
+CAMBODIA,Santiago,2.0,0.0,1
+QATAR,Santiago,1.0,0.0,1
+EAST TIMOR,Santiago,2.0,0.0,1
+LEBANON,Santiago,1.0,0.0,1
+VIETNAM,Santiago,1.0,0.0,1
+GEORGIA,Santiago,1.0,0.0,1
+PAKISTAN,Santiago,1.0,0.0,1
+SAUDI ARABIA,Santiago,1.0,0.0,1
+SINGAPORE,Santiago,1.0,0.0,1
+AUSTRALIA,Santiago,0.0,1.0,1
+NEW ZEALAND,Santiago,0.0,1.0,1
+AMERICAN SAMOA,Santiago,2.0,0.0,1
+FRENCH POLYNESIA,Santiago,1.0,0.0,1
+GHANA,Santiago,1.0,0.0,1
+SOUTH AFRICA,Santiago,2.0,0.0,1
+EGYPT,Santiago,1.0,0.0,1
+KENYA,Santiago,1.0,0.0,1
+MOROCCO,Santiago,2.0,0.0,1
+CAMEROON,Santiago,1.0,0.0,1
+SENEGAL,Santiago,1.0,0.0,1
+CABO VERDE,Santiago,1.0,0.0,1
+ALGERIA,Santiago,1.0,0.0,1
+NIGERIA,Santiago,1.0,0.0,1
+ZAMBIA,Santiago,2.0,0.0,1
+MOZAMBIQUE,Santiago,2.0,0.0,1
+UNITED STATES,Salvador,1.0,0.1,1
+CANADA,Salvador,1.0,0.0,1
+MEXICO,Salvador,1.0,0.0,1
+BRAZIL,Salvador,0.0,1.0,1
+CUBA,Salvador,1.0,0.0,1
+CHILE,Salvador,0.0,1.0,1
+COLOMBIA,Salvador,1.0,0.0,1
+ARGENTINA,Salvador,1.0,0.0,1
+PERU,Salvador,1.0,0.0,1
+ECUADOR,Salvador,1.0,0.0,1
+URUGUAY,Salvador,1.0,0.0,1
+PUERTO RICO,Salvador,1.0,0.0,1
+COSTA RICA,Salvador,1.0,0.0,1
+GUATEMALA,Salvador,1.0,0.0,1
+VENEZUELA,Salvador,1.0,0.0,1
+BOLIVIA,Salvador,1.0,0.0,1
+EL SALVADOR,Salvador,1.0,0.0,1
+DOMINICAN REPUBLIC,Salvador,1.0,0.0,1
+HONDURAS,Salvador,1.0,0.0,1
+NICARAGUA,Salvador,2.0,0.0,1
+PARAGUAY,Salvador,1.0,0.0,1
+PANAMA,Salvador,1.0,0.0,1
+JAMAICA,Salvador,1.0,0.0,1
+TRINIDAD AND TOBAGO,Salvador,1.0,0.0,1
+BARBADOS,Salvador,1.0,0.0,1
+HAITI,Salvador,1.0,0.0,1
+BAHAMAS,Salvador,1.0,0.0,1
+CURACAO,Salvador,1.0,0.0,1
+BELIZE,Salvador,1.0,0.0,1
+MARTINIQUE,Salvador,1.0,0.0,1
+VIRGIN ISLANDS (U.S.),Salvador,1.0,0.0,1
+SURINAME,Salvador,2.0,0.0,1
+FRENCH GUIANA,Salvador,2.0,0.0,1
+BERMUDA,Salvador,2.0,0.0,1
+UNITED KINGDOM,Salvador,1.0,0.0,1
+SPAIN,Salvador,0.0,1.0,1
+GERMANY,Salvador,1.0,0.0,1
+FRANCE,Salvador,1.0,0.0,1
+SWITZERLAND,Salvador,1.0,0.0,1
+NETHERLANDS,Salvador,1.0,0.0,1
+ITALY,Salvador,1.0,0.0,1
+NORWAY,Salvador,1.0,0.0,1
+BELGIUM,Salvador,1.0,0.0,1
+PORTUGAL,Salvador,0.0,1.0,1
+SWEDEN,Salvador,1.0,0.0,1
+DENMARK,Salvador,1.0,0.0,1
+IRELAND,Salvador,1.0,0.0,1
+POLAND,Salvador,1.0,0.0,1
+AUSTRIA,Salvador,1.0,0.0,1
+FINLAND,Salvador,1.0,0.0,1
+HUNGARY,Salvador,1.0,0.0,1
+CZECH REPUBLIC,Salvador,1.0,0.0,1
+RUSSIA,Salvador,1.0,0.0,1
+ROMANIA,Salvador,1.0,0.0,1
+GREECE,Salvador,1.0,0.0,1
+ICELAND,Salvador,1.0,0.0,1
+CROATIA,Salvador,1.0,0.0,1
+SERBIA,Salvador,1.0,0.0,1
+BULGARIA,Salvador,1.0,0.0,1
+LUXEMBOURG,Salvador,1.0,0.0,1
+LITHUANIA,Salvador,1.0,0.0,1
+CYPRUS,Salvador,1.0,0.0,1
+ESTONIA,Salvador,1.0,0.0,1
+ALBANIA,Salvador,1.0,0.0,1
+UKRAINE,Salvador,1.0,0.0,1
+REUNION,Salvador,2.0,0.0,1
+TURKEY,Salvador,1.0,0.0,1
+ISRAEL,Salvador,1.0,0.0,1
+JAPAN,Salvador,1.0,0.0,1
+CHINA,Salvador,1.0,0.0,1
+INDIA,Salvador,1.0,0.0,1
+SOUTH KOREA,Salvador,1.0,0.0,1
+TAIWAN,Salvador,1.0,0.0,1
+UNITED ARAB EMIRATES,Salvador,1.0,0.0,1
+HONG KONG,Salvador,1.0,0.0,1
+MALAYSIA,Salvador,1.0,0.0,1
+PHILIPPINES,Salvador,2.0,0.0,1
+ARMENIA,Salvador,2.0,0.0,1
+IRAQ,Salvador,2.0,0.0,1
+INDONESIA,Salvador,2.0,0.0,1
+THAILAND,Salvador,1.0,0.0,1
+CAMBODIA,Salvador,2.0,0.0,1
+QATAR,Salvador,1.0,0.0,1
+EAST TIMOR,Salvador,2.0,0.0,1
+LEBANON,Salvador,1.0,0.0,1
+VIETNAM,Salvador,1.0,0.0,1
+GEORGIA,Salvador,2.0,0.0,1
+PAKISTAN,Salvador,2.0,0.0,1
+SAUDI ARABIA,Salvador,1.0,0.0,1
+SINGAPORE,Salvador,1.0,0.0,1
+AUSTRALIA,Salvador,1.0,0.0,1
+NEW ZEALAND,Salvador,1.0,0.0,1
+AMERICAN SAMOA,Salvador,2.0,0.0,1
+FRENCH POLYNESIA,Salvador,2.0,0.0,1
+GHANA,Salvador,1.0,0.0,1
+SOUTH AFRICA,Salvador,2.0,0.0,1
+EGYPT,Salvador,1.0,0.0,1
+KENYA,Salvador,1.0,0.0,1
+MOROCCO,Salvador,2.0,0.0,1
+CAMEROON,Salvador,2.0,0.0,1
+SENEGAL,Salvador,1.0,0.0,1
+CABO VERDE,Salvador,1.0,0.0,1
+ALGERIA,Salvador,1.0,0.0,1
+NIGERIA,Salvador,1.0,0.0,1
+ZAMBIA,Salvador,2.0,0.0,1
+MOZAMBIQUE,Salvador,1.0,0.0,1
+UNITED STATES,Madrid,0.25,0.75,1
+CANADA,Madrid,1.0,0.0,1
+MEXICO,Madrid,0.0,1.0,1
+BRAZIL,Madrid,0.0,1.0,1
+CUBA,Madrid,0.0,1.0,1
+CHILE,Madrid,0.0,1.0,1
+COLOMBIA,Madrid,0.0,1.0,1
+ARGENTINA,Madrid,0.0,1.0,1
+PERU,Madrid,0.0,1.0,1
+ECUADOR,Madrid,0.0,1.0,1
+URUGUAY,Madrid,0.0,1.0,1
+PUERTO RICO,Madrid,1.0,0.0,1
+COSTA RICA,Madrid,0.0,1.0,1
+GUATEMALA,Madrid,0.0,1.0,1
+VENEZUELA,Madrid,0.0,1.0,1
+BOLIVIA,Madrid,1.0,0.0,1
+EL SALVADOR,Madrid,0.0,1.0,1
+DOMINICAN REPUBLIC,Madrid,0.0,1.0,1
+HONDURAS,Madrid,1.0,0.0,1
+NICARAGUA,Madrid,2.0,0.0,1
+PARAGUAY,Madrid,1.0,0.0,1
+PANAMA,Madrid,0.0,1.0,1
+JAMAICA,Madrid,1.0,0.0,1
+TRINIDAD AND TOBAGO,Madrid,1.0,0.0,1
+BARBADOS,Madrid,1.0,0.0,1
+HAITI,Madrid,1.0,0.0,1
+BAHAMAS,Madrid,1.0,0.0,1
+CURACAO,Madrid,1.0,0.0,1
+BELIZE,Madrid,1.0,0.0,1
+MARTINIQUE,Madrid,1.0,0.0,1
+VIRGIN ISLANDS (U.S.),Madrid,1.0,0.0,1
+SURINAME,Madrid,2.0,0.0,1
+FRENCH GUIANA,Madrid,2.0,0.0,1
+BERMUDA,Madrid,2.0,0.0,1
+UNITED KINGDOM,Madrid,0.0,1.0,1
+SPAIN,Madrid,0.0,1.0,1
+GERMANY,Madrid,0.0,1.0,1
+FRANCE,Madrid,0.0,1.0,1
+SWITZERLAND,Madrid,0.0,1.0,1
+NETHERLANDS,Madrid,0.0,1.0,1
+ITALY,Madrid,0.0,1.0,1
+NORWAY,Madrid,0.0,1.0,1
+BELGIUM,Madrid,0.0,1.0,1
+PORTUGAL,Madrid,0.0,1.0,1
+SWEDEN,Madrid,0.0,1.0,1
+DENMARK,Madrid,0.0,1.0,1
+IRELAND,Madrid,0.0,1.0,1
+POLAND,Madrid,0.0,1.0,1
+AUSTRIA,Madrid,0.0,1.0,1
+FINLAND,Madrid,0.0,1.0,1
+HUNGARY,Madrid,0.0,1.0,1
+CZECH REPUBLIC,Madrid,0.0,1.0,1
+RUSSIA,Madrid,0.0,1.0,1
+ROMANIA,Madrid,0.0,1.0,1
+GREECE,Madrid,0.0,1.0,1
+ICELAND,Madrid,1.0,0.0,1
+CROATIA,Madrid,1.0,0.0,1
+SERBIA,Madrid,1.0,0.0,1
+BULGARIA,Madrid,0.0,1.0,1
+LUXEMBOURG,Madrid,0.0,1.0,1
+LITHUANIA,Madrid,1.0,0.0,1
+CYPRUS,Madrid,1.0,0.0,1
+ESTONIA,Madrid,1.0,0.0,1
+ALBANIA,Madrid,1.0,0.0,1
+UKRAINE,Madrid,0.0,1.0,1
+REUNION,Madrid,1.0,0.0,1
+TURKEY,Madrid,0.0,1.0,1
+ISRAEL,Madrid,0.0,1.0,1
+JAPAN,Madrid,1.0,0.0,1
+CHINA,Madrid,0.0,1.0,1
+INDIA,Madrid,1.0,0.0,1
+SOUTH KOREA,Madrid,0.0,1.0,1
+TAIWAN,Madrid,1.0,0.0,1
+UNITED ARAB EMIRATES,Madrid,0.0,1.0,1
+HONG KONG,Madrid,1.0,0.0,1
+MALAYSIA,Madrid,1.0,0.0,1
+PHILIPPINES,Madrid,1.0,0.0,1
+ARMENIA,Madrid,1.0,0.0,1
+IRAQ,Madrid,1.0,0.0,1
+INDONESIA,Madrid,1.0,0.0,1
+THAILAND,Madrid,0.0,1.0,1
+CAMBODIA,Madrid,1.0,0.0,1
+QATAR,Madrid,0.0,1.0,1
+EAST TIMOR,Madrid,2.0,0.0,1
+LEBANON,Madrid,1.0,0.0,1
+VIETNAM,Madrid,1.0,0.0,1
+GEORGIA,Madrid,1.0,0.0,1
+PAKISTAN,Madrid,1.0,0.0,1
+SAUDI ARABIA,Madrid,1.0,0.0,1
+SINGAPORE,Madrid,1.0,0.0,1
+AUSTRALIA,Madrid,1.0,0.0,1
+NEW ZEALAND,Madrid,1.0,0.0,1
+AMERICAN SAMOA,Madrid,2.0,0.0,1
+FRENCH POLYNESIA,Madrid,1.0,0.0,1
+GHANA,Madrid,0.0,1.0,1
+SOUTH AFRICA,Madrid,1.0,0.0,1
+EGYPT,Madrid,0.0,1.0,1
+KENYA,Madrid,1.0,0.0,1
+MOROCCO,Madrid,2.0,0.0,1
+CAMEROON,Madrid,1.0,0.0,1
+SENEGAL,Madrid,0.0,1.0,1
+CABO VERDE,Madrid,1.0,0.0,1
+ALGERIA,Madrid,0.0,1.0,1
+NIGERIA,Madrid,1.0,0.0,1
+ZAMBIA,Madrid,1.0,0.0,1
+MOZAMBIQUE,Madrid,1.0,0.0,1
+UNITED STATES,Berlin,0.45,0.55,2
+CANADA,Berlin,1.0,0.0,2
+MEXICO,Berlin,1.0,0.0,2
+BRAZIL,Berlin,1.0,0.0,2
+CUBA,Berlin,1.0,0.0,2
+CHILE,Berlin,1.0,0.0,2
+COLOMBIA,Berlin,1.0,0.0,2
+ARGENTINA,Berlin,1.0,0.0,2
+PERU,Berlin,1.0,0.0,2
+ECUADOR,Berlin,1.0,0.0,2
+URUGUAY,Berlin,1.0,0.0,2
+PUERTO RICO,Berlin,1.0,0.0,2
+COSTA RICA,Berlin,1.0,0.0,2
+GUATEMALA,Berlin,1.0,0.0,2
+VENEZUELA,Berlin,1.0,0.0,2
+BOLIVIA,Berlin,1.0,0.0,2
+EL SALVADOR,Berlin,1.0,0.0,2
+DOMINICAN REPUBLIC,Berlin,1.0,0.0,2
+HONDURAS,Berlin,1.0,0.0,2
+NICARAGUA,Berlin,2.0,0.0,2
+PARAGUAY,Berlin,1.0,0.0,2
+PANAMA,Berlin,1.0,0.0,2
+JAMAICA,Berlin,1.0,0.0,2
+TRINIDAD AND TOBAGO,Berlin,1.0,0.0,2
+BARBADOS,Berlin,1.0,0.0,2
+HAITI,Berlin,1.0,0.0,2
+BAHAMAS,Berlin,1.0,0.0,2
+CURACAO,Berlin,1.0,0.0,2
+BELIZE,Berlin,1.0,0.0,2
+MARTINIQUE,Berlin,1.0,0.0,2
+VIRGIN ISLANDS (U.S.),Berlin,1.0,0.0,2
+SURINAME,Berlin,2.0,0.0,2
+FRENCH GUIANA,Berlin,2.0,0.0,2
+BERMUDA,Berlin,2.0,0.0,2
+UNITED KINGDOM,Berlin,0.0,1.0,2
+SPAIN,Berlin,0.0,1.0,2
+GERMANY,Berlin,0.0,1.0,2
+FRANCE,Berlin,0.0,1.0,2
+SWITZERLAND,Berlin,0.0,1.0,2
+NETHERLANDS,Berlin,0.0,1.0,2
+ITALY,Berlin,0.0,1.0,2
+NORWAY,Berlin,0.0,1.0,2
+BELGIUM,Berlin,0.0,1.0,2
+PORTUGAL,Berlin,0.0,1.0,2
+SWEDEN,Berlin,0.0,1.0,2
+DENMARK,Berlin,0.0,1.0,2
+IRELAND,Berlin,0.0,1.0,2
+POLAND,Berlin,0.0,1.0,2
+AUSTRIA,Berlin,0.0,1.0,2
+FINLAND,Berlin,0.0,1.0,2
+HUNGARY,Berlin,0.0,1.0,2
+CZECH REPUBLIC,Berlin,0.0,1.0,2
+RUSSIA,Berlin,0.0,1.0,2
+ROMANIA,Berlin,0.0,1.0,2
+GREECE,Berlin,0.0,1.0,2
+ICELAND,Berlin,0.0,1.0,2
+CROATIA,Berlin,0.0,1.0,2
+SERBIA,Berlin,0.0,1.0,2
+BULGARIA,Berlin,0.0,1.0,2
+LUXEMBOURG,Berlin,0.0,1.0,2
+LITHUANIA,Berlin,0.0,1.0,2
+CYPRUS,Berlin,0.0,1.0,2
+ESTONIA,Berlin,1.0,0.0,2
+ALBANIA,Berlin,1.0,0.0,2
+UKRAINE,Berlin,0.0,1.0,2
+REUNION,Berlin,1.0,0.0,2
+TURKEY,Berlin,0.0,1.0,2
+ISRAEL,Berlin,0.0,1.0,2
+JAPAN,Berlin,1.0,0.0,2
+CHINA,Berlin,0.0,1.0,2
+INDIA,Berlin,1.0,0.0,2
+SOUTH KOREA,Berlin,1.0,0.0,2
+TAIWAN,Berlin,1.0,0.0,2
+UNITED ARAB EMIRATES,Berlin,1.0,0.0,2
+HONG KONG,Berlin,1.0,0.0,2
+MALAYSIA,Berlin,1.0,0.0,2
+PHILIPPINES,Berlin,1.0,0.0,2
+ARMENIA,Berlin,1.0,0.0,2
+IRAQ,Berlin,1.0,0.0,2
+INDONESIA,Berlin,1.0,0.0,2
+THAILAND,Berlin,1.0,0.0,2
+CAMBODIA,Berlin,2.0,0.0,2
+QATAR,Berlin,0.0,1.0,2
+EAST TIMOR,Berlin,2.0,0.0,2
+LEBANON,Berlin,0.0,1.0,2
+VIETNAM,Berlin,1.0,0.0,2
+GEORGIA,Berlin,1.0,0.0,2
+PAKISTAN,Berlin,1.0,0.0,2
+SAUDI ARABIA,Berlin,1.0,0.0,2
+SINGAPORE,Berlin,1.0,0.0,2
+AUSTRALIA,Berlin,1.0,0.0,2
+NEW ZEALAND,Berlin,2.0,0.0,2
+AMERICAN SAMOA,Berlin,2.0,0.0,2
+FRENCH POLYNESIA,Berlin,2.0,0.0,2
+GHANA,Berlin,1.0,0.0,2
+SOUTH AFRICA,Berlin,1.0,0.0,2
+EGYPT,Berlin,0.0,1.0,2
+KENYA,Berlin,1.0,0.0,2
+MOROCCO,Berlin,2.0,0.0,2
+CAMEROON,Berlin,1.0,0.0,2
+SENEGAL,Berlin,1.0,0.0,2
+CABO VERDE,Berlin,1.0,0.0,2
+ALGERIA,Berlin,1.0,0.0,2
+NIGERIA,Berlin,1.0,0.0,2
+ZAMBIA,Berlin,1.0,0.0,2
+MOZAMBIQUE,Berlin,1.0,0.0,2
+UNITED STATES,Rome,0.1,0.9,2
+CANADA,Rome,0.0,1.0,2
+MEXICO,Rome,1.0,0.0,2
+BRAZIL,Rome,0.0,1.0,2
+CUBA,Rome,0.0,1.0,2
+CHILE,Rome,1.0,0.0,2
+COLOMBIA,Rome,1.0,0.0,2
+ARGENTINA,Rome,0.0,1.0,2
+PERU,Rome,1.0,0.0,2
+ECUADOR,Rome,1.0,0.0,2
+URUGUAY,Rome,1.0,0.0,2
+PUERTO RICO,Rome,1.0,0.0,2
+COSTA RICA,Rome,1.0,0.0,2
+GUATEMALA,Rome,1.0,0.0,2
+VENEZUELA,Rome,0.0,1.0,2
+BOLIVIA,Rome,1.0,0.0,2
+EL SALVADOR,Rome,1.0,0.0,2
+DOMINICAN REPUBLIC,Rome,1.0,0.0,2
+HONDURAS,Rome,1.0,0.0,2
+NICARAGUA,Rome,2.0,0.0,2
+PARAGUAY,Rome,1.0,0.0,2
+PANAMA,Rome,1.0,0.0,2
+JAMAICA,Rome,1.0,0.0,2
+TRINIDAD AND TOBAGO,Rome,1.0,0.0,2
+BARBADOS,Rome,1.0,0.0,2
+HAITI,Rome,1.0,0.0,2
+BAHAMAS,Rome,1.0,0.0,2
+CURACAO,Rome,1.0,0.0,2
+BELIZE,Rome,1.0,0.0,2
+MARTINIQUE,Rome,1.0,0.0,2
+VIRGIN ISLANDS (U.S.),Rome,1.0,0.0,2
+SURINAME,Rome,2.0,0.0,2
+FRENCH GUIANA,Rome,2.0,0.0,2
+BERMUDA,Rome,2.0,0.0,2
+UNITED KINGDOM,Rome,0.0,1.0,2
+SPAIN,Rome,0.0,1.0,2
+GERMANY,Rome,0.0,1.0,2
+FRANCE,Rome,0.0,1.0,2
+SWITZERLAND,Rome,0.0,1.0,2
+NETHERLANDS,Rome,0.0,1.0,2
+ITALY,Rome,0.0,1.0,2
+NORWAY,Rome,0.0,1.0,2
+BELGIUM,Rome,0.0,1.0,2
+PORTUGAL,Rome,0.0,1.0,2
+SWEDEN,Rome,0.0,1.0,2
+DENMARK,Rome,0.0,1.0,2
+IRELAND,Rome,0.0,1.0,2
+POLAND,Rome,0.0,1.0,2
+AUSTRIA,Rome,0.0,1.0,2
+FINLAND,Rome,0.0,1.0,2
+HUNGARY,Rome,0.0,1.0,2
+CZECH REPUBLIC,Rome,0.0,1.0,2
+RUSSIA,Rome,0.0,1.0,2
+ROMANIA,Rome,0.0,1.0,2
+GREECE,Rome,0.0,1.0,2
+ICELAND,Rome,1.0,0.0,2
+CROATIA,Rome,1.0,0.0,2
+SERBIA,Rome,0.0,1.0,2
+BULGARIA,Rome,0.0,1.0,2
+LUXEMBOURG,Rome,0.0,1.0,2
+LITHUANIA,Rome,0.0,1.0,2
+CYPRUS,Rome,1.0,0.0,2
+ESTONIA,Rome,1.0,0.0,2
+ALBANIA,Rome,0.0,1.0,2
+UKRAINE,Rome,0.0,1.0,2
+REUNION,Rome,1.0,0.0,2
+TURKEY,Rome,0.0,1.0,2
+ISRAEL,Rome,0.0,1.0,2
+JAPAN,Rome,0.0,1.0,2
+CHINA,Rome,0.0,1.0,2
+INDIA,Rome,0.0,1.0,2
+SOUTH KOREA,Rome,0.0,1.0,2
+TAIWAN,Rome,1.0,0.0,2
+UNITED ARAB EMIRATES,Rome,0.0,1.0,2
+HONG KONG,Rome,0.0,1.0,2
+MALAYSIA,Rome,1.0,0.0,2
+PHILIPPINES,Rome,1.0,0.0,2
+ARMENIA,Rome,0.0,1.0,2
+IRAQ,Rome,1.0,0.0,2
+INDONESIA,Rome,1.0,0.0,2
+THAILAND,Rome,0.0,1.0,2
+CAMBODIA,Rome,1.0,0.0,2
+QATAR,Rome,0.0,1.0,2
+EAST TIMOR,Rome,2.0,0.0,2
+LEBANON,Rome,0.0,1.0,2
+VIETNAM,Rome,1.0,0.0,2
+GEORGIA,Rome,0.0,1.0,2
+PAKISTAN,Rome,1.0,0.0,2
+SAUDI ARABIA,Rome,0.0,1.0,2
+SINGAPORE,Rome,0.0,1.0,2
+AUSTRALIA,Rome,1.0,0.0,2
+NEW ZEALAND,Rome,1.0,0.0,2
+AMERICAN SAMOA,Rome,2.0,0.0,2
+FRENCH POLYNESIA,Rome,1.0,0.0,2
+GHANA,Rome,0.0,1.0,2
+SOUTH AFRICA,Rome,1.0,0.0,2
+EGYPT,Rome,0.0,1.0,2
+KENYA,Rome,1.0,0.0,2
+MOROCCO,Rome,2.0,0.0,2
+CAMEROON,Rome,1.0,0.0,2
+SENEGAL,Rome,1.0,0.0,2
+CABO VERDE,Rome,1.0,0.0,2
+ALGERIA,Rome,0.0,1.0,2
+NIGERIA,Rome,1.0,0.0,2
+ZAMBIA,Rome,1.0,0.0,2
+MOZAMBIQUE,Rome,1.0,0.0,2
+UNITED STATES,Lisbon,0.6,0.4,1
+CANADA,Lisbon,0.0,1.0,1
+MEXICO,Lisbon,1.0,0.0,1
+BRAZIL,Lisbon,0.0,1.0,1
+CUBA,Lisbon,1.0,0.0,1
+CHILE,Lisbon,1.0,0.0,1
+COLOMBIA,Lisbon,1.0,0.0,1
+ARGENTINA,Lisbon,1.0,0.0,1
+PERU,Lisbon,1.0,0.0,1
+ECUADOR,Lisbon,1.0,0.0,1
+URUGUAY,Lisbon,1.0,0.0,1
+PUERTO RICO,Lisbon,1.0,0.0,1
+COSTA RICA,Lisbon,1.0,0.0,1
+GUATEMALA,Lisbon,1.0,0.0,1
+VENEZUELA,Lisbon,0.0,1.0,1
+BOLIVIA,Lisbon,1.0,0.0,1
+EL SALVADOR,Lisbon,1.0,0.0,1
+DOMINICAN REPUBLIC,Lisbon,1.0,0.0,1
+HONDURAS,Lisbon,1.0,0.0,1
+NICARAGUA,Lisbon,2.0,0.0,1
+PARAGUAY,Lisbon,1.0,0.0,1
+PANAMA,Lisbon,1.0,0.0,1
+JAMAICA,Lisbon,1.0,0.0,1
+TRINIDAD AND TOBAGO,Lisbon,1.0,0.0,1
+BARBADOS,Lisbon,1.0,0.0,1
+HAITI,Lisbon,1.0,0.0,1
+BAHAMAS,Lisbon,1.0,0.0,1
+CURACAO,Lisbon,1.0,0.0,1
+BELIZE,Lisbon,1.0,0.0,1
+MARTINIQUE,Lisbon,1.0,0.0,1
+VIRGIN ISLANDS (U.S.),Lisbon,1.0,0.0,1
+SURINAME,Lisbon,2.0,0.0,1
+FRENCH GUIANA,Lisbon,2.0,0.0,1
+BERMUDA,Lisbon,2.0,0.0,1
+UNITED KINGDOM,Lisbon,0.0,1.0,1
+SPAIN,Lisbon,0.0,1.0,1
+GERMANY,Lisbon,0.0,1.0,1
+FRANCE,Lisbon,0.0,1.0,1
+SWITZERLAND,Lisbon,0.0,1.0,1
+NETHERLANDS,Lisbon,0.0,1.0,1
+ITALY,Lisbon,0.0,1.0,1
+NORWAY,Lisbon,0.0,1.0,1
+BELGIUM,Lisbon,0.0,1.0,1
+PORTUGAL,Lisbon,0.0,1.0,1
+SWEDEN,Lisbon,0.0,1.0,1
+DENMARK,Lisbon,0.0,1.0,1
+IRELAND,Lisbon,0.0,1.0,1
+POLAND,Lisbon,0.0,1.0,1
+AUSTRIA,Lisbon,0.0,1.0,1
+FINLAND,Lisbon,0.0,1.0,1
+HUNGARY,Lisbon,0.0,1.0,1
+CZECH REPUBLIC,Lisbon,0.0,1.0,1
+RUSSIA,Lisbon,0.0,1.0,1
+ROMANIA,Lisbon,0.0,1.0,1
+GREECE,Lisbon,1.0,0.0,1
+ICELAND,Lisbon,1.0,0.0,1
+CROATIA,Lisbon,1.0,0.0,1
+SERBIA,Lisbon,1.0,0.0,1
+BULGARIA,Lisbon,1.0,0.0,1
+LUXEMBOURG,Lisbon,0.0,1.0,1
+LITHUANIA,Lisbon,1.0,0.0,1
+CYPRUS,Lisbon,1.0,0.0,1
+ESTONIA,Lisbon,1.0,0.0,1
+ALBANIA,Lisbon,1.0,0.0,1
+UKRAINE,Lisbon,0.0,1.0,1
+REUNION,Lisbon,1.0,0.0,1
+TURKEY,Lisbon,0.0,1.0,1
+ISRAEL,Lisbon,1.0,0.0,1
+JAPAN,Lisbon,1.0,0.0,1
+CHINA,Lisbon,1.0,0.0,1
+INDIA,Lisbon,1.0,0.0,1
+SOUTH KOREA,Lisbon,1.0,0.0,1
+TAIWAN,Lisbon,1.0,0.0,1
+UNITED ARAB EMIRATES,Lisbon,0.0,1.0,1
+HONG KONG,Lisbon,1.0,0.0,1
+MALAYSIA,Lisbon,1.0,0.0,1
+PHILIPPINES,Lisbon,1.0,0.0,1
+ARMENIA,Lisbon,1.0,0.0,1
+IRAQ,Lisbon,1.0,0.0,1
+INDONESIA,Lisbon,1.0,0.0,1
+THAILAND,Lisbon,1.0,0.0,1
+CAMBODIA,Lisbon,2.0,0.0,1
+QATAR,Lisbon,1.0,0.0,1
+EAST TIMOR,Lisbon,2.0,0.0,1
+LEBANON,Lisbon,1.0,0.0,1
+VIETNAM,Lisbon,1.0,0.0,1
+GEORGIA,Lisbon,1.0,0.0,1
+PAKISTAN,Lisbon,1.0,0.0,1
+SAUDI ARABIA,Lisbon,1.0,0.0,1
+SINGAPORE,Lisbon,1.0,0.0,1
+AUSTRALIA,Lisbon,1.0,0.0,1
+NEW ZEALAND,Lisbon,2.0,0.0,1
+AMERICAN SAMOA,Lisbon,2.0,0.0,1
+FRENCH POLYNESIA,Lisbon,2.0,0.0,1
+GHANA,Lisbon,0.0,1.0,1
+SOUTH AFRICA,Lisbon,1.0,0.0,1
+EGYPT,Lisbon,1.0,0.0,1
+KENYA,Lisbon,1.0,0.0,1
+MOROCCO,Lisbon,2.0,0.0,1
+CAMEROON,Lisbon,1.0,0.0,1
+SENEGAL,Lisbon,0.0,1.0,1
+CABO VERDE,Lisbon,0.0,1.0,1
+ALGERIA,Lisbon,0.0,1.0,1
+NIGERIA,Lisbon,1.0,0.0,1
+ZAMBIA,Lisbon,1.0,0.0,1
+MOZAMBIQUE,Lisbon,0.0,1.0,1
+UNITED STATES,Athens,1.0,0.0,1
+CANADA,Athens,0.0,1.0,1
+MEXICO,Athens,1.0,0.0,1
+BRAZIL,Athens,1.0,0.0,1
+CUBA,Athens,1.0,0.0,1
+CHILE,Athens,1.0,0.0,1
+COLOMBIA,Athens,1.0,0.0,1
+ARGENTINA,Athens,1.0,0.0,1
+PERU,Athens,1.0,0.0,1
+ECUADOR,Athens,1.0,0.0,1
+URUGUAY,Athens,1.0,0.0,1
+PUERTO RICO,Athens,1.0,0.0,1
+COSTA RICA,Athens,1.0,0.0,1
+GUATEMALA,Athens,1.0,0.0,1
+VENEZUELA,Athens,1.0,0.0,1
+BOLIVIA,Athens,2.0,0.0,1
+EL SALVADOR,Athens,1.0,0.0,1
+DOMINICAN REPUBLIC,Athens,1.0,0.0,1
+HONDURAS,Athens,2.0,0.0,1
+NICARAGUA,Athens,2.0,0.0,1
+PARAGUAY,Athens,2.0,0.0,1
+PANAMA,Athens,1.0,0.0,1
+JAMAICA,Athens,1.0,0.0,1
+TRINIDAD AND TOBAGO,Athens,1.0,0.0,1
+BARBADOS,Athens,1.0,0.0,1
+HAITI,Athens,1.0,0.0,1
+BAHAMAS,Athens,1.0,0.0,1
+CURACAO,Athens,1.0,0.0,1
+BELIZE,Athens,2.0,0.0,1
+MARTINIQUE,Athens,1.0,0.0,1
+VIRGIN ISLANDS (U.S.),Athens,1.0,0.0,1
+SURINAME,Athens,2.0,0.0,1
+FRENCH GUIANA,Athens,2.0,0.0,1
+BERMUDA,Athens,2.0,0.0,1
+UNITED KINGDOM,Athens,0.0,1.0,1
+SPAIN,Athens,0.0,1.0,1
+GERMANY,Athens,0.0,1.0,1
+FRANCE,Athens,0.0,1.0,1
+SWITZERLAND,Athens,0.0,1.0,1
+NETHERLANDS,Athens,0.0,1.0,1
+ITALY,Athens,0.0,1.0,1
+NORWAY,Athens,0.0,1.0,1
+BELGIUM,Athens,0.0,1.0,1
+PORTUGAL,Athens,1.0,0.0,1
+SWEDEN,Athens,0.0,1.0,1
+DENMARK,Athens,0.0,1.0,1
+IRELAND,Athens,0.0,1.0,1
+POLAND,Athens,0.0,1.0,1
+AUSTRIA,Athens,0.0,1.0,1
+FINLAND,Athens,0.0,1.0,1
+HUNGARY,Athens,0.0,1.0,1
+CZECH REPUBLIC,Athens,0.0,1.0,1
+RUSSIA,Athens,0.0,1.0,1
+ROMANIA,Athens,0.0,1.0,1
+GREECE,Athens,0.0,1.0,1
+ICELAND,Athens,1.0,0.0,1
+CROATIA,Athens,1.0,0.0,1
+SERBIA,Athens,0.0,1.0,1
+BULGARIA,Athens,0.0,1.0,1
+LUXEMBOURG,Athens,1.0,0.0,1
+LITHUANIA,Athens,1.0,0.0,1
+CYPRUS,Athens,0.0,1.0,1
+ESTONIA,Athens,1.0,0.0,1
+ALBANIA,Athens,0.0,1.0,1
+UKRAINE,Athens,0.0,1.0,1
+REUNION,Athens,1.0,0.0,1
+TURKEY,Athens,0.0,1.0,1
+ISRAEL,Athens,0.0,1.0,1
+JAPAN,Athens,1.0,0.0,1
+CHINA,Athens,1.0,0.0,1
+INDIA,Athens,1.0,0.0,1
+SOUTH KOREA,Athens,1.0,0.0,1
+TAIWAN,Athens,1.0,0.0,1
+UNITED ARAB EMIRATES,Athens,0.0,1.0,1
+HONG KONG,Athens,1.0,0.0,1
+MALAYSIA,Athens,1.0,0.0,1
+PHILIPPINES,Athens,1.0,0.0,1
+ARMENIA,Athens,0.0,1.0,1
+IRAQ,Athens,1.0,0.0,1
+INDONESIA,Athens,1.0,0.0,1
+THAILAND,Athens,1.0,0.0,1
+CAMBODIA,Athens,2.0,0.0,1
+QATAR,Athens,0.0,1.0,1
+EAST TIMOR,Athens,2.0,0.0,1
+LEBANON,Athens,0.0,1.0,1
+VIETNAM,Athens,1.0,0.0,1
+GEORGIA,Athens,0.0,1.0,1
+PAKISTAN,Athens,1.0,0.0,1
+SAUDI ARABIA,Athens,1.0,0.0,1
+SINGAPORE,Athens,1.0,0.0,1
+AUSTRALIA,Athens,1.0,0.0,1
+NEW ZEALAND,Athens,2.0,0.0,1
+AMERICAN SAMOA,Athens,2.0,0.0,1
+FRENCH POLYNESIA,Athens,2.0,0.0,1
+GHANA,Athens,1.0,0.0,1
+SOUTH AFRICA,Athens,1.0,0.0,1
+EGYPT,Athens,0.0,1.0,1
+KENYA,Athens,1.0,0.0,1
+MOROCCO,Athens,2.0,0.0,1
+CAMEROON,Athens,1.0,0.0,1
+SENEGAL,Athens,1.0,0.0,1
+CABO VERDE,Athens,1.0,0.0,1
+ALGERIA,Athens,1.0,0.0,1
+NIGERIA,Athens,1.0,0.0,1
+ZAMBIA,Athens,1.0,0.0,1
+MOZAMBIQUE,Athens,2.0,0.0,1
+UNITED STATES,New York City,0.0,1.0,5
+CANADA,New York City,0.0,1.0,5
+MEXICO,New York City,0.0,1.0,5
+BRAZIL,New York City,0.0,1.0,5
+CUBA,New York City,1.0,0.0,5
+CHILE,New York City,0.0,1.0,5
+COLOMBIA,New York City,0.0,1.0,5
+ARGENTINA,New York City,0.0,1.0,5
+PERU,New York City,0.0,1.0,5
+ECUADOR,New York City,1.0,0.0,5
+URUGUAY,New York City,1.0,0.0,5
+PUERTO RICO,New York City,0.0,1.0,5
+COSTA RICA,New York City,0.0,1.0,5
+GUATEMALA,New York City,0.0,1.0,5
+VENEZUELA,New York City,0.0,1.0,5
+BOLIVIA,New York City,1.0,0.0,5
+EL SALVADOR,New York City,0.0,1.0,5
+DOMINICAN REPUBLIC,New York City,0.0,1.0,5
+HONDURAS,New York City,1.0,0.0,5
+NICARAGUA,New York City,2.0,0.0,5
+PARAGUAY,New York City,1.0,0.0,5
+PANAMA,New York City,0.0,1.0,5
+JAMAICA,New York City,0.0,1.0,5
+TRINIDAD AND TOBAGO,New York City,0.0,1.0,5
+BARBADOS,New York City,0.0,1.0,5
+HAITI,New York City,0.0,1.0,5
+BAHAMAS,New York City,0.0,1.0,5
+CURACAO,New York City,1.0,0.0,5
+BELIZE,New York City,0.0,1.0,5
+MARTINIQUE,New York City,1.0,0.0,5
+VIRGIN ISLANDS (U.S.),New York City,0.0,1.0,5
+SURINAME,New York City,2.0,0.0,5
+FRENCH GUIANA,New York City,2.0,0.0,5
+BERMUDA,New York City,2.0,0.0,5
+UNITED KINGDOM,New York City,0.0,1.0,5
+SPAIN,New York City,0.0,1.0,5
+GERMANY,New York City,0.0,1.0,5
+FRANCE,New York City,0.0,1.0,5
+SWITZERLAND,New York City,0.0,1.0,5
+NETHERLANDS,New York City,0.0,1.0,5
+ITALY,New York City,0.0,1.0,5
+NORWAY,New York City,0.0,1.0,5
+BELGIUM,New York City,0.0,1.0,5
+PORTUGAL,New York City,0.0,1.0,5
+SWEDEN,New York City,0.0,1.0,5
+DENMARK,New York City,0.0,1.0,5
+IRELAND,New York City,0.0,1.0,5
+POLAND,New York City,0.0,1.0,5
+AUSTRIA,New York City,0.0,1.0,5
+FINLAND,New York City,0.0,1.0,5
+HUNGARY,New York City,1.0,0.0,5
+CZECH REPUBLIC,New York City,1.0,0.0,5
+RUSSIA,New York City,0.0,1.0,5
+ROMANIA,New York City,1.0,0.0,5
+GREECE,New York City,1.0,0.0,5
+ICELAND,New York City,0.0,1.0,5
+CROATIA,New York City,1.0,0.0,5
+SERBIA,New York City,1.0,0.0,5
+BULGARIA,New York City,1.0,0.0,5
+LUXEMBOURG,New York City,1.0,0.0,5
+LITHUANIA,New York City,1.0,0.0,5
+CYPRUS,New York City,1.0,0.0,5
+ESTONIA,New York City,1.0,0.0,5
+ALBANIA,New York City,1.0,0.0,5
+UKRAINE,New York City,0.0,1.0,5
+REUNION,New York City,1.0,0.0,5
+TURKEY,New York City,0.0,1.0,5
+ISRAEL,New York City,0.0,1.0,5
+JAPAN,New York City,0.0,1.0,5
+CHINA,New York City,0.0,1.0,5
+INDIA,New York City,0.0,1.0,5
+SOUTH KOREA,New York City,0.0,1.0,5
+TAIWAN,New York City,0.0,1.0,5
+UNITED ARAB EMIRATES,New York City,0.0,1.0,5
+HONG KONG,New York City,0.0,1.0,5
+MALAYSIA,New York City,1.0,0.0,5
+PHILIPPINES,New York City,1.0,0.0,5
+ARMENIA,New York City,1.0,0.0,5
+IRAQ,New York City,1.0,0.0,5
+INDONESIA,New York City,1.0,0.0,5
+THAILAND,New York City,1.0,0.0,5
+CAMBODIA,New York City,1.0,0.0,5
+QATAR,New York City,0.0,1.0,5
+EAST TIMOR,New York City,2.0,0.0,5
+LEBANON,New York City,1.0,0.0,5
+VIETNAM,New York City,1.0,0.0,5
+GEORGIA,New York City,1.0,0.0,5
+PAKISTAN,New York City,1.0,0.0,5
+SAUDI ARABIA,New York City,0.0,1.0,5
+SINGAPORE,New York City,1.0,0.0,5
+AUSTRALIA,New York City,1.0,0.0,5
+NEW ZEALAND,New York City,1.0,0.0,5
+AMERICAN SAMOA,New York City,2.0,0.0,5
+FRENCH POLYNESIA,New York City,1.0,0.0,5
+GHANA,New York City,0.0,1.0,5
+SOUTH AFRICA,New York City,1.0,0.0,5
+EGYPT,New York City,0.0,1.0,5
+KENYA,New York City,1.0,0.0,5
+MOROCCO,New York City,2.0,0.0,5
+CAMEROON,New York City,1.0,0.0,5
+SENEGAL,New York City,0.0,1.0,5
+CABO VERDE,New York City,1.0,0.0,5
+ALGERIA,New York City,1.0,0.0,5
+NIGERIA,New York City,1.0,0.0,5
+ZAMBIA,New York City,1.0,0.0,5
+MOZAMBIQUE,New York City,1.0,0.0,5
+UNITED STATES,Washington DC,0.0,1.0,3
+CANADA,Washington DC,0.0,1.0,3
+MEXICO,Washington DC,0.0,1.0,3
+BRAZIL,Washington DC,0.0,1.0,3
+CUBA,Washington DC,1.0,0.0,3
+CHILE,Washington DC,1.0,0.0,3
+COLOMBIA,Washington DC,0.0,1.0,3
+ARGENTINA,Washington DC,1.0,0.0,3
+PERU,Washington DC,1.0,0.0,3
+ECUADOR,Washington DC,1.0,0.0,3
+URUGUAY,Washington DC,1.0,0.0,3
+PUERTO RICO,Washington DC,0.0,1.0,3
+COSTA RICA,Washington DC,0.0,1.0,3
+GUATEMALA,Washington DC,0.0,1.0,3
+VENEZUELA,Washington DC,1.0,0.0,3
+BOLIVIA,Washington DC,1.0,0.0,3
+EL SALVADOR,Washington DC,0.0,1.0,3
+DOMINICAN REPUBLIC,Washington DC,1.0,0.0,3
+HONDURAS,Washington DC,1.0,0.0,3
+NICARAGUA,Washington DC,2.0,0.0,3
+PARAGUAY,Washington DC,1.0,0.0,3
+PANAMA,Washington DC,0.0,1.0,3
+JAMAICA,Washington DC,1.0,0.0,3
+TRINIDAD AND TOBAGO,Washington DC,1.0,0.0,3
+BARBADOS,Washington DC,1.0,0.0,3
+HAITI,Washington DC,1.0,0.0,3
+BAHAMAS,Washington DC,0.0,1.0,3
+CURACAO,Washington DC,1.0,0.0,3
+BELIZE,Washington DC,1.0,0.0,3
+MARTINIQUE,Washington DC,1.0,0.0,3
+VIRGIN ISLANDS (U.S.),Washington DC,0.0,1.0,3
+SURINAME,Washington DC,2.0,0.0,3
+FRENCH GUIANA,Washington DC,2.0,0.0,3
+BERMUDA,Washington DC,2.0,0.0,3
+UNITED KINGDOM,Washington DC,0.0,1.0,3
+SPAIN,Washington DC,1.0,0.0,3
+GERMANY,Washington DC,1.0,0.0,3
+FRANCE,Washington DC,0.0,1.0,3
+SWITZERLAND,Washington DC,0.0,1.0,3
+NETHERLANDS,Washington DC,0.0,1.0,3
+ITALY,Washington DC,0.0,1.0,3
+NORWAY,Washington DC,1.0,0.0,3
+BELGIUM,Washington DC,0.0,1.0,3
+PORTUGAL,Washington DC,1.0,0.0,3
+SWEDEN,Washington DC,1.0,0.0,3
+DENMARK,Washington DC,0.0,1.0,3
+IRELAND,Washington DC,0.0,1.0,3
+POLAND,Washington DC,1.0,0.0,3
+AUSTRIA,Washington DC,0.0,1.0,3
+FINLAND,Washington DC,1.0,0.0,3
+HUNGARY,Washington DC,1.0,0.0,3
+CZECH REPUBLIC,Washington DC,1.0,0.0,3
+RUSSIA,Washington DC,0.0,1.0,3
+ROMANIA,Washington DC,1.0,0.0,3
+GREECE,Washington DC,1.0,0.0,3
+ICELAND,Washington DC,0.0,1.0,3
+CROATIA,Washington DC,1.0,0.0,3
+SERBIA,Washington DC,1.0,0.0,3
+BULGARIA,Washington DC,1.0,0.0,3
+LUXEMBOURG,Washington DC,1.0,0.0,3
+LITHUANIA,Washington DC,1.0,0.0,3
+CYPRUS,Washington DC,1.0,0.0,3
+ESTONIA,Washington DC,1.0,0.0,3
+ALBANIA,Washington DC,1.0,0.0,3
+UKRAINE,Washington DC,1.0,0.0,3
+REUNION,Washington DC,1.0,0.0,3
+TURKEY,Washington DC,0.0,1.0,3
+ISRAEL,Washington DC,1.0,0.0,3
+JAPAN,Washington DC,0.0,1.0,3
+CHINA,Washington DC,0.0,1.0,3
+INDIA,Washington DC,1.0,0.0,3
+SOUTH KOREA,Washington DC,0.0,1.0,3
+TAIWAN,Washington DC,1.0,0.0,3
+UNITED ARAB EMIRATES,Washington DC,0.0,1.0,3
+HONG KONG,Washington DC,1.0,0.0,3
+MALAYSIA,Washington DC,1.0,0.0,3
+PHILIPPINES,Washington DC,1.0,0.0,3
+ARMENIA,Washington DC,1.0,0.0,3
+IRAQ,Washington DC,1.0,0.0,3
+INDONESIA,Washington DC,1.0,0.0,3
+THAILAND,Washington DC,1.0,0.0,3
+CAMBODIA,Washington DC,1.0,0.0,3
+QATAR,Washington DC,0.0,1.0,3
+EAST TIMOR,Washington DC,2.0,0.0,3
+LEBANON,Washington DC,1.0,0.0,3
+VIETNAM,Washington DC,1.0,0.0,3
+GEORGIA,Washington DC,1.0,0.0,3
+PAKISTAN,Washington DC,1.0,0.0,3
+SAUDI ARABIA,Washington DC,0.0,1.0,3
+SINGAPORE,Washington DC,1.0,0.0,3
+AUSTRALIA,Washington DC,1.0,0.0,3
+NEW ZEALAND,Washington DC,1.0,0.0,3
+AMERICAN SAMOA,Washington DC,2.0,0.0,3
+FRENCH POLYNESIA,Washington DC,1.0,0.0,3
+GHANA,Washington DC,1.0,0.0,3
+SOUTH AFRICA,Washington DC,1.0,0.0,3
+EGYPT,Washington DC,1.0,0.0,3
+KENYA,Washington DC,1.0,0.0,3
+MOROCCO,Washington DC,2.0,0.0,3
+CAMEROON,Washington DC,1.0,0.0,3
+SENEGAL,Washington DC,0.0,1.0,3
+CABO VERDE,Washington DC,1.0,0.0,3
+ALGERIA,Washington DC,1.0,0.0,3
+NIGERIA,Washington DC,1.0,0.0,3
+ZAMBIA,Washington DC,1.0,0.0,3
+MOZAMBIQUE,Washington DC,1.0,0.0,3
+UNITED STATES,Miami,0.0,1.0,2
+CANADA,Miami,0.0,1.0,2
+MEXICO,Miami,0.0,1.0,2
+BRAZIL,Miami,0.0,1.0,2
+CUBA,Miami,1.0,0.0,2
+CHILE,Miami,0.0,1.0,2
+COLOMBIA,Miami,0.0,1.0,2
+ARGENTINA,Miami,0.0,1.0,2
+PERU,Miami,0.0,1.0,2
+ECUADOR,Miami,0.0,1.0,2
+URUGUAY,Miami,0.0,1.0,2
+PUERTO RICO,Miami,0.0,1.0,2
+COSTA RICA,Miami,0.0,1.0,2
+GUATEMALA,Miami,0.0,1.0,2
+VENEZUELA,Miami,0.0,1.0,2
+BOLIVIA,Miami,0.0,1.0,2
+EL SALVADOR,Miami,0.0,1.0,2
+DOMINICAN REPUBLIC,Miami,0.0,1.0,2
+HONDURAS,Miami,0.0,1.0,2
+NICARAGUA,Miami,2.0,0.0,2
+PARAGUAY,Miami,0.0,1.0,2
+PANAMA,Miami,0.0,1.0,2
+JAMAICA,Miami,0.0,1.0,2
+TRINIDAD AND TOBAGO,Miami,0.0,1.0,2
+BARBADOS,Miami,0.0,1.0,2
+HAITI,Miami,0.0,1.0,2
+BAHAMAS,Miami,0.0,1.0,2
+CURACAO,Miami,0.0,1.0,2
+BELIZE,Miami,0.0,1.0,2
+MARTINIQUE,Miami,0.0,1.0,2
+VIRGIN ISLANDS (U.S.),Miami,0.0,1.0,2
+SURINAME,Miami,2.0,0.0,2
+FRENCH GUIANA,Miami,2.0,0.0,2
+BERMUDA,Miami,2.0,0.0,2
+UNITED KINGDOM,Miami,0.0,1.0,2
+SPAIN,Miami,0.0,1.0,2
+GERMANY,Miami,0.0,1.0,2
+FRANCE,Miami,0.0,1.0,2
+SWITZERLAND,Miami,0.0,1.0,2
+NETHERLANDS,Miami,0.0,1.0,2
+ITALY,Miami,0.0,1.0,2
+NORWAY,Miami,0.0,1.0,2
+BELGIUM,Miami,1.0,0.0,2
+PORTUGAL,Miami,0.0,1.0,2
+SWEDEN,Miami,0.0,1.0,2
+DENMARK,Miami,0.0,1.0,2
+IRELAND,Miami,1.0,0.0,2
+POLAND,Miami,1.0,0.0,2
+AUSTRIA,Miami,1.0,0.0,2
+FINLAND,Miami,1.0,0.0,2
+HUNGARY,Miami,1.0,0.0,2
+CZECH REPUBLIC,Miami,1.0,0.0,2
+RUSSIA,Miami,0.0,1.0,2
+ROMANIA,Miami,1.0,0.0,2
+GREECE,Miami,1.0,0.0,2
+ICELAND,Miami,1.0,0.0,2
+CROATIA,Miami,1.0,0.0,2
+SERBIA,Miami,1.0,0.0,2
+BULGARIA,Miami,1.0,0.0,2
+LUXEMBOURG,Miami,1.0,0.0,2
+LITHUANIA,Miami,1.0,0.0,2
+CYPRUS,Miami,1.0,0.0,2
+ESTONIA,Miami,1.0,0.0,2
+ALBANIA,Miami,1.0,0.0,2
+UKRAINE,Miami,1.0,0.0,2
+REUNION,Miami,1.0,0.0,2
+TURKEY,Miami,1.0,0.0,2
+ISRAEL,Miami,1.0,0.0,2
+JAPAN,Miami,1.0,0.0,2
+CHINA,Miami,1.0,0.0,2
+INDIA,Miami,1.0,0.0,2
+SOUTH KOREA,Miami,1.0,0.0,2
+TAIWAN,Miami,1.0,0.0,2
+UNITED ARAB EMIRATES,Miami,1.0,0.0,2
+HONG KONG,Miami,1.0,0.0,2
+MALAYSIA,Miami,1.0,0.0,2
+PHILIPPINES,Miami,1.0,0.0,2
+ARMENIA,Miami,1.0,0.0,2
+IRAQ,Miami,1.0,0.0,2
+INDONESIA,Miami,2.0,0.0,2
+THAILAND,Miami,1.0,0.0,2
+CAMBODIA,Miami,2.0,0.0,2
+QATAR,Miami,1.0,0.0,2
+EAST TIMOR,Miami,2.0,0.0,2
+LEBANON,Miami,1.0,0.0,2
+VIETNAM,Miami,1.0,0.0,2
+GEORGIA,Miami,1.0,0.0,2
+PAKISTAN,Miami,1.0,0.0,2
+SAUDI ARABIA,Miami,1.0,0.0,2
+SINGAPORE,Miami,1.0,0.0,2
+AUSTRALIA,Miami,1.0,0.0,2
+NEW ZEALAND,Miami,1.0,0.0,2
+AMERICAN SAMOA,Miami,2.0,0.0,2
+FRENCH POLYNESIA,Miami,1.0,0.0,2
+GHANA,Miami,1.0,0.0,2
+SOUTH AFRICA,Miami,1.0,0.0,2
+EGYPT,Miami,1.0,0.0,2
+KENYA,Miami,1.0,0.0,2
+MOROCCO,Miami,2.0,0.0,2
+CAMEROON,Miami,1.0,0.0,2
+SENEGAL,Miami,1.0,0.0,2
+CABO VERDE,Miami,1.0,0.0,2
+ALGERIA,Miami,1.0,0.0,2
+NIGERIA,Miami,1.0,0.0,2
+ZAMBIA,Miami,1.0,0.0,2
+MOZAMBIQUE,Miami,1.0,0.0,2
+UNITED STATES,Chicago,0.0,1.0,2
+CANADA,Chicago,0.0,1.0,2
+MEXICO,Chicago,0.0,1.0,2
+BRAZIL,Chicago,0.0,1.0,2
+CUBA,Chicago,1.0,0.0,2
+CHILE,Chicago,1.0,0.0,2
+COLOMBIA,Chicago,1.0,0.0,2
+ARGENTINA,Chicago,1.0,0.0,2
+PERU,Chicago,1.0,0.0,2
+ECUADOR,Chicago,1.0,0.0,2
+URUGUAY,Chicago,1.0,0.0,2
+PUERTO RICO,Chicago,0.0,1.0,2
+COSTA RICA,Chicago,0.0,1.0,2
+GUATEMALA,Chicago,1.0,0.0,2
+VENEZUELA,Chicago,1.0,0.0,2
+BOLIVIA,Chicago,1.0,0.0,2
+EL SALVADOR,Chicago,0.0,1.0,2
+DOMINICAN REPUBLIC,Chicago,1.0,0.0,2
+HONDURAS,Chicago,1.0,0.0,2
+NICARAGUA,Chicago,2.0,0.0,2
+PARAGUAY,Chicago,1.0,0.0,2
+PANAMA,Chicago,0.0,1.0,2
+JAMAICA,Chicago,1.0,0.0,2
+TRINIDAD AND TOBAGO,Chicago,1.0,0.0,2
+BARBADOS,Chicago,1.0,0.0,2
+HAITI,Chicago,1.0,0.0,2
+BAHAMAS,Chicago,0.0,1.0,2
+CURACAO,Chicago,1.0,0.0,2
+BELIZE,Chicago,1.0,0.0,2
+MARTINIQUE,Chicago,1.0,0.0,2
+VIRGIN ISLANDS (U.S.),Chicago,0.0,1.0,2
+SURINAME,Chicago,2.0,0.0,2
+FRENCH GUIANA,Chicago,2.0,0.0,2
+BERMUDA,Chicago,2.0,0.0,2
+UNITED KINGDOM,Chicago,0.0,1.0,2
+SPAIN,Chicago,0.0,1.0,2
+GERMANY,Chicago,0.0,1.0,2
+FRANCE,Chicago,0.0,1.0,2
+SWITZERLAND,Chicago,0.0,1.0,2
+NETHERLANDS,Chicago,0.0,1.0,2
+ITALY,Chicago,0.0,1.0,2
+NORWAY,Chicago,1.0,0.0,2
+BELGIUM,Chicago,0.0,1.0,2
+PORTUGAL,Chicago,1.0,0.0,2
+SWEDEN,Chicago,0.0,1.0,2
+DENMARK,Chicago,0.0,1.0,2
+IRELAND,Chicago,0.0,1.0,2
+POLAND,Chicago,0.0,1.0,2
+AUSTRIA,Chicago,0.0,1.0,2
+FINLAND,Chicago,1.0,0.0,2
+HUNGARY,Chicago,1.0,0.0,2
+CZECH REPUBLIC,Chicago,1.0,0.0,2
+RUSSIA,Chicago,1.0,0.0,2
+ROMANIA,Chicago,1.0,0.0,2
+GREECE,Chicago,1.0,0.0,2
+ICELAND,Chicago,1.0,0.0,2
+CROATIA,Chicago,1.0,0.0,2
+SERBIA,Chicago,1.0,0.0,2
+BULGARIA,Chicago,1.0,0.0,2
+LUXEMBOURG,Chicago,1.0,0.0,2
+LITHUANIA,Chicago,1.0,0.0,2
+CYPRUS,Chicago,1.0,0.0,2
+ESTONIA,Chicago,1.0,0.0,2
+ALBANIA,Chicago,1.0,0.0,2
+UKRAINE,Chicago,1.0,0.0,2
+REUNION,Chicago,1.0,0.0,2
+TURKEY,Chicago,0.0,1.0,2
+ISRAEL,Chicago,1.0,0.0,2
+JAPAN,Chicago,0.0,1.0,2
+CHINA,Chicago,0.0,1.0,2
+INDIA,Chicago,0.0,1.0,2
+SOUTH KOREA,Chicago,0.0,1.0,2
+TAIWAN,Chicago,1.0,0.0,2
+UNITED ARAB EMIRATES,Chicago,1.0,0.0,2
+HONG KONG,Chicago,0.0,1.0,2
+MALAYSIA,Chicago,1.0,0.0,2
+PHILIPPINES,Chicago,1.0,0.0,2
+ARMENIA,Chicago,1.0,0.0,2
+IRAQ,Chicago,1.0,0.0,2
+INDONESIA,Chicago,1.0,0.0,2
+THAILAND,Chicago,1.0,0.0,2
+CAMBODIA,Chicago,1.0,0.0,2
+QATAR,Chicago,0.0,1.0,2
+EAST TIMOR,Chicago,2.0,0.0,2
+LEBANON,Chicago,1.0,0.0,2
+VIETNAM,Chicago,1.0,0.0,2
+GEORGIA,Chicago,1.0,0.0,2
+PAKISTAN,Chicago,1.0,0.0,2
+SAUDI ARABIA,Chicago,1.0,0.0,2
+SINGAPORE,Chicago,1.0,0.0,2
+AUSTRALIA,Chicago,1.0,0.0,2
+NEW ZEALAND,Chicago,1.0,0.0,2
+AMERICAN SAMOA,Chicago,2.0,0.0,2
+FRENCH POLYNESIA,Chicago,1.0,0.0,2
+GHANA,Chicago,1.0,0.0,2
+SOUTH AFRICA,Chicago,1.0,0.0,2
+EGYPT,Chicago,1.0,0.0,2
+KENYA,Chicago,1.0,0.0,2
+MOROCCO,Chicago,2.0,0.0,2
+CAMEROON,Chicago,1.0,0.0,2
+SENEGAL,Chicago,1.0,0.0,2
+CABO VERDE,Chicago,1.0,0.0,2
+ALGERIA,Chicago,1.0,0.0,2
+NIGERIA,Chicago,1.0,0.0,2
+ZAMBIA,Chicago,1.0,0.0,2
+MOZAMBIQUE,Chicago,2.0,0.0,2
+UNITED STATES,Toronto,0.1,0.9,2
+CANADA,Toronto,0.0,1.0,2
+MEXICO,Toronto,0.0,1.0,2
+BRAZIL,Toronto,0.0,1.0,2
+CUBA,Toronto,0.0,1.0,2
+CHILE,Toronto,0.0,1.0,2
+COLOMBIA,Toronto,0.0,1.0,2
+ARGENTINA,Toronto,1.0,0.0,2
+PERU,Toronto,0.0,1.0,2
+ECUADOR,Toronto,1.0,0.0,2
+URUGUAY,Toronto,1.0,0.0,2
+PUERTO RICO,Toronto,0.0,1.0,2
+COSTA RICA,Toronto,0.0,1.0,2
+GUATEMALA,Toronto,1.0,0.0,2
+VENEZUELA,Toronto,1.0,0.0,2
+BOLIVIA,Toronto,1.0,0.0,2
+EL SALVADOR,Toronto,0.0,1.0,2
+DOMINICAN REPUBLIC,Toronto,1.0,0.0,2
+HONDURAS,Toronto,1.0,0.0,2
+NICARAGUA,Toronto,2.0,0.0,2
+PARAGUAY,Toronto,1.0,0.0,2
+PANAMA,Toronto,0.0,1.0,2
+JAMAICA,Toronto,0.0,1.0,2
+TRINIDAD AND TOBAGO,Toronto,0.0,1.0,2
+BARBADOS,Toronto,0.0,1.0,2
+HAITI,Toronto,1.0,0.0,2
+BAHAMAS,Toronto,0.0,1.0,2
+CURACAO,Toronto,1.0,0.0,2
+BELIZE,Toronto,1.0,0.0,2
+MARTINIQUE,Toronto,1.0,0.0,2
+VIRGIN ISLANDS (U.S.),Toronto,1.0,0.0,2
+SURINAME,Toronto,2.0,0.0,2
+FRENCH GUIANA,Toronto,2.0,0.0,2
+BERMUDA,Toronto,2.0,0.0,2
+UNITED KINGDOM,Toronto,0.0,1.0,2
+SPAIN,Toronto,1.0,0.0,2
+GERMANY,Toronto,1.0,0.0,2
+FRANCE,Toronto,0.0,1.0,2
+SWITZERLAND,Toronto,0.0,1.0,2
+NETHERLANDS,Toronto,0.0,1.0,2
+ITALY,Toronto,0.0,1.0,2
+NORWAY,Toronto,1.0,0.0,2
+BELGIUM,Toronto,0.0,1.0,2
+PORTUGAL,Toronto,0.0,1.0,2
+SWEDEN,Toronto,1.0,0.0,2
+DENMARK,Toronto,0.0,1.0,2
+IRELAND,Toronto,0.0,1.0,2
+POLAND,Toronto,0.0,1.0,2
+AUSTRIA,Toronto,0.0,1.0,2
+FINLAND,Toronto,1.0,0.0,2
+HUNGARY,Toronto,1.0,0.0,2
+CZECH REPUBLIC,Toronto,1.0,0.0,2
+RUSSIA,Toronto,0.0,1.0,2
+ROMANIA,Toronto,1.0,0.0,2
+GREECE,Toronto,0.0,1.0,2
+ICELAND,Toronto,0.0,1.0,2
+CROATIA,Toronto,1.0,0.0,2
+SERBIA,Toronto,1.0,0.0,2
+BULGARIA,Toronto,1.0,0.0,2
+LUXEMBOURG,Toronto,1.0,0.0,2
+LITHUANIA,Toronto,1.0,0.0,2
+CYPRUS,Toronto,1.0,0.0,2
+ESTONIA,Toronto,1.0,0.0,2
+ALBANIA,Toronto,1.0,0.0,2
+UKRAINE,Toronto,1.0,0.0,2
+REUNION,Toronto,1.0,0.0,2
+TURKEY,Toronto,0.0,1.0,2
+ISRAEL,Toronto,0.0,1.0,2
+JAPAN,Toronto,0.0,1.0,2
+CHINA,Toronto,0.0,1.0,2
+INDIA,Toronto,1.0,0.0,2
+SOUTH KOREA,Toronto,0.0,1.0,2
+TAIWAN,Toronto,0.0,1.0,2
+UNITED ARAB EMIRATES,Toronto,0.0,1.0,2
+HONG KONG,Toronto,0.0,1.0,2
+MALAYSIA,Toronto,1.0,0.0,2
+PHILIPPINES,Toronto,1.0,0.0,2
+ARMENIA,Toronto,1.0,0.0,2
+IRAQ,Toronto,1.0,0.0,2
+INDONESIA,Toronto,1.0,0.0,2
+THAILAND,Toronto,1.0,0.0,2
+CAMBODIA,Toronto,1.0,0.0,2
+QATAR,Toronto,1.0,0.0,2
+EAST TIMOR,Toronto,2.0,0.0,2
+LEBANON,Toronto,1.0,0.0,2
+VIETNAM,Toronto,1.0,0.0,2
+GEORGIA,Toronto,1.0,0.0,2
+PAKISTAN,Toronto,0.0,1.0,2
+SAUDI ARABIA,Toronto,1.0,0.0,2
+SINGAPORE,Toronto,1.0,0.0,2
+AUSTRALIA,Toronto,1.0,0.0,2
+NEW ZEALAND,Toronto,1.0,0.0,2
+AMERICAN SAMOA,Toronto,2.0,0.0,2
+FRENCH POLYNESIA,Toronto,1.0,0.0,2
+GHANA,Toronto,1.0,0.0,2
+SOUTH AFRICA,Toronto,1.0,0.0,2
+EGYPT,Toronto,0.0,1.0,2
+KENYA,Toronto,1.0,0.0,2
+MOROCCO,Toronto,2.0,0.0,2
+CAMEROON,Toronto,1.0,0.0,2
+SENEGAL,Toronto,1.0,0.0,2
+CABO VERDE,Toronto,1.0,0.0,2
+ALGERIA,Toronto,1.0,0.0,2
+NIGERIA,Toronto,1.0,0.0,2
+ZAMBIA,Toronto,1.0,0.0,2
+MOZAMBIQUE,Toronto,1.0,0.0,2
+UNITED STATES,Montreal,0.1,0.9,1
+CANADA,Montreal,0.0,1.0,1
+MEXICO,Montreal,0.0,1.0,1
+BRAZIL,Montreal,1.0,0.0,1
+CUBA,Montreal,1.0,0.0,1
+CHILE,Montreal,1.0,0.0,1
+COLOMBIA,Montreal,1.0,0.0,1
+ARGENTINA,Montreal,1.0,0.0,1
+PERU,Montreal,1.0,0.0,1
+ECUADOR,Montreal,1.0,0.0,1
+URUGUAY,Montreal,1.0,0.0,1
+PUERTO RICO,Montreal,1.0,0.0,1
+COSTA RICA,Montreal,1.0,0.0,1
+GUATEMALA,Montreal,1.0,0.0,1
+VENEZUELA,Montreal,1.0,0.0,1
+BOLIVIA,Montreal,1.0,0.0,1
+EL SALVADOR,Montreal,1.0,0.0,1
+DOMINICAN REPUBLIC,Montreal,1.0,0.0,1
+HONDURAS,Montreal,1.0,0.0,1
+NICARAGUA,Montreal,2.0,0.0,1
+PARAGUAY,Montreal,1.0,0.0,1
+PANAMA,Montreal,1.0,0.0,1
+JAMAICA,Montreal,1.0,0.0,1
+TRINIDAD AND TOBAGO,Montreal,1.0,0.0,1
+BARBADOS,Montreal,1.0,0.0,1
+HAITI,Montreal,0.0,1.0,1
+BAHAMAS,Montreal,1.0,0.0,1
+CURACAO,Montreal,1.0,0.0,1
+BELIZE,Montreal,1.0,0.0,1
+MARTINIQUE,Montreal,0.0,1.0,1
+VIRGIN ISLANDS (U.S.),Montreal,1.0,0.0,1
+SURINAME,Montreal,2.0,0.0,1
+FRENCH GUIANA,Montreal,2.0,0.0,1
+BERMUDA,Montreal,2.0,0.0,1
+UNITED KINGDOM,Montreal,0.0,1.0,1
+SPAIN,Montreal,1.0,0.0,1
+GERMANY,Montreal,1.0,0.0,1
+FRANCE,Montreal,0.0,1.0,1
+SWITZERLAND,Montreal,0.0,1.0,1
+NETHERLANDS,Montreal,0.0,1.0,1
+ITALY,Montreal,0.0,1.0,1
+NORWAY,Montreal,1.0,0.0,1
+BELGIUM,Montreal,0.0,1.0,1
+PORTUGAL,Montreal,0.0,1.0,1
+SWEDEN,Montreal,1.0,0.0,1
+DENMARK,Montreal,1.0,0.0,1
+IRELAND,Montreal,1.0,0.0,1
+POLAND,Montreal,1.0,0.0,1
+AUSTRIA,Montreal,1.0,0.0,1
+FINLAND,Montreal,1.0,0.0,1
+HUNGARY,Montreal,1.0,0.0,1
+CZECH REPUBLIC,Montreal,1.0,0.0,1
+RUSSIA,Montreal,1.0,0.0,1
+ROMANIA,Montreal,1.0,0.0,1
+GREECE,Montreal,0.0,1.0,1
+ICELAND,Montreal,1.0,0.0,1
+CROATIA,Montreal,1.0,0.0,1
+SERBIA,Montreal,1.0,0.0,1
+BULGARIA,Montreal,1.0,0.0,1
+LUXEMBOURG,Montreal,1.0,0.0,1
+LITHUANIA,Montreal,1.0,0.0,1
+CYPRUS,Montreal,1.0,0.0,1
+ESTONIA,Montreal,1.0,0.0,1
+ALBANIA,Montreal,1.0,0.0,1
+UKRAINE,Montreal,1.0,0.0,1
+REUNION,Montreal,1.0,0.0,1
+TURKEY,Montreal,1.0,0.0,1
+ISRAEL,Montreal,0.0,1.0,1
+JAPAN,Montreal,1.0,0.0,1
+CHINA,Montreal,1.0,0.0,1
+INDIA,Montreal,1.0,0.0,1
+SOUTH KOREA,Montreal,1.0,0.0,1
+TAIWAN,Montreal,1.0,0.0,1
+UNITED ARAB EMIRATES,Montreal,1.0,0.0,1
+HONG KONG,Montreal,1.0,0.0,1
+MALAYSIA,Montreal,1.0,0.0,1
+PHILIPPINES,Montreal,1.0,0.0,1
+ARMENIA,Montreal,1.0,0.0,1
+IRAQ,Montreal,1.0,0.0,1
+INDONESIA,Montreal,1.0,0.0,1
+THAILAND,Montreal,1.0,0.0,1
+CAMBODIA,Montreal,2.0,0.0,1
+QATAR,Montreal,0.0,1.0,1
+EAST TIMOR,Montreal,2.0,0.0,1
+LEBANON,Montreal,1.0,0.0,1
+VIETNAM,Montreal,1.0,0.0,1
+GEORGIA,Montreal,1.0,0.0,1
+PAKISTAN,Montreal,1.0,0.0,1
+SAUDI ARABIA,Montreal,1.0,0.0,1
+SINGAPORE,Montreal,1.0,0.0,1
+AUSTRALIA,Montreal,1.0,0.0,1
+NEW ZEALAND,Montreal,1.0,0.0,1
+AMERICAN SAMOA,Montreal,2.0,0.0,1
+FRENCH POLYNESIA,Montreal,1.0,0.0,1
+GHANA,Montreal,1.0,0.0,1
+SOUTH AFRICA,Montreal,1.0,0.0,1
+EGYPT,Montreal,1.0,0.0,1
+KENYA,Montreal,1.0,0.0,1
+MOROCCO,Montreal,2.0,0.0,1
+CAMEROON,Montreal,1.0,0.0,1
+SENEGAL,Montreal,1.0,0.0,1
+CABO VERDE,Montreal,1.0,0.0,1
+ALGERIA,Montreal,0.0,1.0,1
+NIGERIA,Montreal,1.0,0.0,1
+ZAMBIA,Montreal,1.0,0.0,1
+MOZAMBIQUE,Montreal,1.0,0.0,1
+UNITED STATES,Buenos Aires,0.6,0.4,2
+CANADA,Buenos Aires,1.0,0.0,2
+MEXICO,Buenos Aires,0.0,1.0,2
+BRAZIL,Buenos Aires,0.0,1.0,2
+CUBA,Buenos Aires,0.0,1.0,2
+CHILE,Buenos Aires,0.0,1.0,2
+COLOMBIA,Buenos Aires,0.0,1.0,2
+ARGENTINA,Buenos Aires,0.0,1.0,2
+PERU,Buenos Aires,0.0,1.0,2
+ECUADOR,Buenos Aires,1.0,0.0,2
+URUGUAY,Buenos Aires,0.0,1.0,2
+PUERTO RICO,Buenos Aires,1.0,0.0,2
+COSTA RICA,Buenos Aires,1.0,0.0,2
+GUATEMALA,Buenos Aires,1.0,0.0,2
+VENEZUELA,Buenos Aires,0.0,1.0,2
+BOLIVIA,Buenos Aires,1.0,0.0,2
+EL SALVADOR,Buenos Aires,1.0,0.0,2
+DOMINICAN REPUBLIC,Buenos Aires,1.0,0.0,2
+HONDURAS,Buenos Aires,1.0,0.0,2
+NICARAGUA,Buenos Aires,2.0,0.0,2
+PARAGUAY,Buenos Aires,0.0,1.0,2
+PANAMA,Buenos Aires,0.0,1.0,2
+JAMAICA,Buenos Aires,1.0,0.0,2
+TRINIDAD AND TOBAGO,Buenos Aires,1.0,0.0,2
+BARBADOS,Buenos Aires,1.0,0.0,2
+HAITI,Buenos Aires,1.0,0.0,2
+BAHAMAS,Buenos Aires,1.0,0.0,2
+CURACAO,Buenos Aires,1.0,0.0,2
+BELIZE,Buenos Aires,1.0,0.0,2
+MARTINIQUE,Buenos Aires,1.0,0.0,2
+VIRGIN ISLANDS (U.S.),Buenos Aires,1.0,0.0,2
+SURINAME,Buenos Aires,2.0,0.0,2
+FRENCH GUIANA,Buenos Aires,2.0,0.0,2
+BERMUDA,Buenos Aires,2.0,0.0,2
+UNITED KINGDOM,Buenos Aires,0.0,1.0,2
+SPAIN,Buenos Aires,0.0,1.0,2
+GERMANY,Buenos Aires,1.0,0.0,2
+FRANCE,Buenos Aires,0.0,1.0,2
+SWITZERLAND,Buenos Aires,1.0,0.0,2
+NETHERLANDS,Buenos Aires,0.0,1.0,2
+ITALY,Buenos Aires,0.0,1.0,2
+NORWAY,Buenos Aires,1.0,0.0,2
+BELGIUM,Buenos Aires,1.0,0.0,2
+PORTUGAL,Buenos Aires,1.0,0.0,2
+SWEDEN,Buenos Aires,1.0,0.0,2
+DENMARK,Buenos Aires,1.0,0.0,2
+IRELAND,Buenos Aires,1.0,0.0,2
+POLAND,Buenos Aires,1.0,0.0,2
+AUSTRIA,Buenos Aires,1.0,0.0,2
+FINLAND,Buenos Aires,1.0,0.0,2
+HUNGARY,Buenos Aires,1.0,0.0,2
+CZECH REPUBLIC,Buenos Aires,1.0,0.0,2
+RUSSIA,Buenos Aires,1.0,0.0,2
+ROMANIA,Buenos Aires,1.0,0.0,2
+GREECE,Buenos Aires,1.0,0.0,2
+ICELAND,Buenos Aires,1.0,0.0,2
+CROATIA,Buenos Aires,1.0,0.0,2
+SERBIA,Buenos Aires,1.0,0.0,2
+BULGARIA,Buenos Aires,1.0,0.0,2
+LUXEMBOURG,Buenos Aires,1.0,0.0,2
+LITHUANIA,Buenos Aires,1.0,0.0,2
+CYPRUS,Buenos Aires,1.0,0.0,2
+ESTONIA,Buenos Aires,1.0,0.0,2
+ALBANIA,Buenos Aires,1.0,0.0,2
+UKRAINE,Buenos Aires,1.0,0.0,2
+REUNION,Buenos Aires,1.0,0.0,2
+TURKEY,Buenos Aires,1.0,0.0,2
+ISRAEL,Buenos Aires,1.0,0.0,2
+JAPAN,Buenos Aires,1.0,0.0,2
+CHINA,Buenos Aires,1.0,0.0,2
+INDIA,Buenos Aires,1.0,0.0,2
+SOUTH KOREA,Buenos Aires,1.0,0.0,2
+TAIWAN,Buenos Aires,1.0,0.0,2
+UNITED ARAB EMIRATES,Buenos Aires,1.0,0.0,2
+HONG KONG,Buenos Aires,1.0,0.0,2
+MALAYSIA,Buenos Aires,1.0,0.0,2
+PHILIPPINES,Buenos Aires,1.0,0.0,2
+ARMENIA,Buenos Aires,1.0,0.0,2
+IRAQ,Buenos Aires,2.0,0.0,2
+INDONESIA,Buenos Aires,2.0,0.0,2
+THAILAND,Buenos Aires,1.0,0.0,2
+CAMBODIA,Buenos Aires,2.0,0.0,2
+QATAR,Buenos Aires,1.0,0.0,2
+EAST TIMOR,Buenos Aires,2.0,0.0,2
+LEBANON,Buenos Aires,1.0,0.0,2
+VIETNAM,Buenos Aires,1.0,0.0,2
+GEORGIA,Buenos Aires,1.0,0.0,2
+PAKISTAN,Buenos Aires,1.0,0.0,2
+SAUDI ARABIA,Buenos Aires,1.0,0.0,2
+SINGAPORE,Buenos Aires,1.0,0.0,2
+AUSTRALIA,Buenos Aires,1.0,0.0,2
+NEW ZEALAND,Buenos Aires,1.0,0.0,2
+AMERICAN SAMOA,Buenos Aires,2.0,0.0,2
+FRENCH POLYNESIA,Buenos Aires,2.0,0.0,2
+GHANA,Buenos Aires,1.0,0.0,2
+SOUTH AFRICA,Buenos Aires,1.0,0.0,2
+EGYPT,Buenos Aires,1.0,0.0,2
+KENYA,Buenos Aires,1.0,0.0,2
+MOROCCO,Buenos Aires,2.0,0.0,2
+CAMEROON,Buenos Aires,1.0,0.0,2
+SENEGAL,Buenos Aires,1.0,0.0,2
+CABO VERDE,Buenos Aires,1.0,0.0,2
+ALGERIA,Buenos Aires,1.0,0.0,2
+NIGERIA,Buenos Aires,1.0,0.0,2
+ZAMBIA,Buenos Aires,1.0,0.0,2
+MOZAMBIQUE,Buenos Aires,2.0,0.0,2
+UNITED STATES,Sao Paulo,0.1,0.9,3
+CANADA,Sao Paulo,0.0,1.0,3
+MEXICO,Sao Paulo,0.0,1.0,3
+BRAZIL,Sao Paulo,0.0,1.0,3
+CUBA,Sao Paulo,1.0,0.0,3
+CHILE,Sao Paulo,0.0,1.0,3
+COLOMBIA,Sao Paulo,0.0,1.0,3
+ARGENTINA,Sao Paulo,0.0,1.0,3
+PERU,Sao Paulo,0.0,1.0,3
+ECUADOR,Sao Paulo,0.0,1.0,3
+URUGUAY,Sao Paulo,0.0,1.0,3
+PUERTO RICO,Sao Paulo,1.0,0.0,3
+COSTA RICA,Sao Paulo,1.0,0.0,3
+GUATEMALA,Sao Paulo,1.0,0.0,3
+VENEZUELA,Sao Paulo,0.0,1.0,3
+BOLIVIA,Sao Paulo,1.0,0.0,3
+EL SALVADOR,Sao Paulo,1.0,0.0,3
+DOMINICAN REPUBLIC,Sao Paulo,0.0,1.0,3
+HONDURAS,Sao Paulo,1.0,0.0,3
+NICARAGUA,Sao Paulo,2.0,0.0,3
+PARAGUAY,Sao Paulo,0.0,1.0,3
+PANAMA,Sao Paulo,0.0,1.0,3
+JAMAICA,Sao Paulo,1.0,0.0,3
+TRINIDAD AND TOBAGO,Sao Paulo,1.0,0.0,3
+BARBADOS,Sao Paulo,0.0,1.0,3
+HAITI,Sao Paulo,1.0,0.0,3
+BAHAMAS,Sao Paulo,1.0,0.0,3
+CURACAO,Sao Paulo,1.0,0.0,3
+BELIZE,Sao Paulo,1.0,0.0,3
+MARTINIQUE,Sao Paulo,1.0,0.0,3
+VIRGIN ISLANDS (U.S.),Sao Paulo,1.0,0.0,3
+SURINAME,Sao Paulo,2.0,0.0,3
+FRENCH GUIANA,Sao Paulo,2.0,0.0,3
+BERMUDA,Sao Paulo,2.0,0.0,3
+UNITED KINGDOM,Sao Paulo,0.0,1.0,3
+SPAIN,Sao Paulo,0.0,1.0,3
+GERMANY,Sao Paulo,1.0,0.0,3
+FRANCE,Sao Paulo,0.0,1.0,3
+SWITZERLAND,Sao Paulo,0.0,1.0,3
+NETHERLANDS,Sao Paulo,0.0,1.0,3
+ITALY,Sao Paulo,0.0,1.0,3
+NORWAY,Sao Paulo,1.0,0.0,3
+BELGIUM,Sao Paulo,1.0,0.0,3
+PORTUGAL,Sao Paulo,0.0,1.0,3
+SWEDEN,Sao Paulo,1.0,0.0,3
+DENMARK,Sao Paulo,1.0,0.0,3
+IRELAND,Sao Paulo,1.0,0.0,3
+POLAND,Sao Paulo,1.0,0.0,3
+AUSTRIA,Sao Paulo,1.0,0.0,3
+FINLAND,Sao Paulo,1.0,0.0,3
+HUNGARY,Sao Paulo,1.0,0.0,3
+CZECH REPUBLIC,Sao Paulo,1.0,0.0,3
+RUSSIA,Sao Paulo,1.0,0.0,3
+ROMANIA,Sao Paulo,1.0,0.0,3
+GREECE,Sao Paulo,1.0,0.0,3
+ICELAND,Sao Paulo,1.0,0.0,3
+CROATIA,Sao Paulo,1.0,0.0,3
+SERBIA,Sao Paulo,1.0,0.0,3
+BULGARIA,Sao Paulo,1.0,0.0,3
+LUXEMBOURG,Sao Paulo,1.0,0.0,3
+LITHUANIA,Sao Paulo,1.0,0.0,3
+CYPRUS,Sao Paulo,1.0,0.0,3
+ESTONIA,Sao Paulo,1.0,0.0,3
+ALBANIA,Sao Paulo,1.0,0.0,3
+UKRAINE,Sao Paulo,1.0,0.0,3
+REUNION,Sao Paulo,1.0,0.0,3
+TURKEY,Sao Paulo,0.0,1.0,3
+ISRAEL,Sao Paulo,1.0,0.0,3
+JAPAN,Sao Paulo,1.0,0.0,3
+CHINA,Sao Paulo,1.0,0.0,3
+INDIA,Sao Paulo,1.0,0.0,3
+SOUTH KOREA,Sao Paulo,1.0,0.0,3
+TAIWAN,Sao Paulo,1.0,0.0,3
+UNITED ARAB EMIRATES,Sao Paulo,0.0,1.0,3
+HONG KONG,Sao Paulo,1.0,0.0,3
+MALAYSIA,Sao Paulo,1.0,0.0,3
+PHILIPPINES,Sao Paulo,1.0,0.0,3
+ARMENIA,Sao Paulo,1.0,0.0,3
+IRAQ,Sao Paulo,1.0,0.0,3
+INDONESIA,Sao Paulo,1.0,0.0,3
+THAILAND,Sao Paulo,1.0,0.0,3
+CAMBODIA,Sao Paulo,2.0,0.0,3
+QATAR,Sao Paulo,0.0,1.0,3
+EAST TIMOR,Sao Paulo,2.0,0.0,3
+LEBANON,Sao Paulo,1.0,0.0,3
+VIETNAM,Sao Paulo,1.0,0.0,3
+GEORGIA,Sao Paulo,1.0,0.0,3
+PAKISTAN,Sao Paulo,1.0,0.0,3
+SAUDI ARABIA,Sao Paulo,1.0,0.0,3
+SINGAPORE,Sao Paulo,1.0,0.0,3
+AUSTRALIA,Sao Paulo,1.0,0.0,3
+NEW ZEALAND,Sao Paulo,1.0,0.0,3
+AMERICAN SAMOA,Sao Paulo,2.0,0.0,3
+FRENCH POLYNESIA,Sao Paulo,1.0,0.0,3
+GHANA,Sao Paulo,1.0,0.0,3
+SOUTH AFRICA,Sao Paulo,1.0,0.0,3
+EGYPT,Sao Paulo,1.0,0.0,3
+KENYA,Sao Paulo,1.0,0.0,3
+MOROCCO,Sao Paulo,2.0,0.0,3
+CAMEROON,Sao Paulo,1.0,0.0,3
+SENEGAL,Sao Paulo,1.0,0.0,3
+CABO VERDE,Sao Paulo,1.0,0.0,3
+ALGERIA,Sao Paulo,1.0,0.0,3
+NIGERIA,Sao Paulo,1.0,0.0,3
+ZAMBIA,Sao Paulo,1.0,0.0,3
+MOZAMBIQUE,Sao Paulo,1.0,0.0,3
+UNITED STATES,Rio de Janeiro,0.6,0.4,2
+CANADA,Rio de Janeiro,1.0,0.0,2
+MEXICO,Rio de Janeiro,1.0,0.0,2
+BRAZIL,Rio de Janeiro,0.0,1.0,2
+CUBA,Rio de Janeiro,1.0,0.0,2
+CHILE,Rio de Janeiro,0.0,1.0,2
+COLOMBIA,Rio de Janeiro,0.0,1.0,2
+ARGENTINA,Rio de Janeiro,0.0,1.0,2
+PERU,Rio de Janeiro,0.0,1.0,2
+ECUADOR,Rio de Janeiro,1.0,0.0,2
+URUGUAY,Rio de Janeiro,0.0,1.0,2
+PUERTO RICO,Rio de Janeiro,1.0,0.0,2
+COSTA RICA,Rio de Janeiro,1.0,0.0,2
+GUATEMALA,Rio de Janeiro,1.0,0.0,2
+VENEZUELA,Rio de Janeiro,1.0,0.0,2
+BOLIVIA,Rio de Janeiro,1.0,0.0,2
+EL SALVADOR,Rio de Janeiro,1.0,0.0,2
+DOMINICAN REPUBLIC,Rio de Janeiro,0.0,1.0,2
+HONDURAS,Rio de Janeiro,1.0,0.0,2
+NICARAGUA,Rio de Janeiro,2.0,0.0,2
+PARAGUAY,Rio de Janeiro,1.0,0.0,2
+PANAMA,Rio de Janeiro,0.0,1.0,2
+JAMAICA,Rio de Janeiro,1.0,0.0,2
+TRINIDAD AND TOBAGO,Rio de Janeiro,1.0,0.0,2
+BARBADOS,Rio de Janeiro,1.0,0.0,2
+HAITI,Rio de Janeiro,1.0,0.0,2
+BAHAMAS,Rio de Janeiro,1.0,0.0,2
+CURACAO,Rio de Janeiro,1.0,0.0,2
+BELIZE,Rio de Janeiro,1.0,0.0,2
+MARTINIQUE,Rio de Janeiro,1.0,0.0,2
+VIRGIN ISLANDS (U.S.),Rio de Janeiro,1.0,0.0,2
+SURINAME,Rio de Janeiro,2.0,0.0,2
+FRENCH GUIANA,Rio de Janeiro,2.0,0.0,2
+BERMUDA,Rio de Janeiro,2.0,0.0,2
+UNITED KINGDOM,Rio de Janeiro,0.0,1.0,2
+SPAIN,Rio de Janeiro,0.0,1.0,2
+GERMANY,Rio de Janeiro,1.0,0.0,2
+FRANCE,Rio de Janeiro,0.0,1.0,2
+SWITZERLAND,Rio de Janeiro,1.0,0.0,2
+NETHERLANDS,Rio de Janeiro,0.0,1.0,2
+ITALY,Rio de Janeiro,0.0,1.0,2
+NORWAY,Rio de Janeiro,1.0,0.0,2
+BELGIUM,Rio de Janeiro,1.0,0.0,2
+PORTUGAL,Rio de Janeiro,0.0,1.0,2
+SWEDEN,Rio de Janeiro,1.0,0.0,2
+DENMARK,Rio de Janeiro,1.0,0.0,2
+IRELAND,Rio de Janeiro,1.0,0.0,2
+POLAND,Rio de Janeiro,1.0,0.0,2
+AUSTRIA,Rio de Janeiro,1.0,0.0,2
+FINLAND,Rio de Janeiro,1.0,0.0,2
+HUNGARY,Rio de Janeiro,1.0,0.0,2
+CZECH REPUBLIC,Rio de Janeiro,1.0,0.0,2
+RUSSIA,Rio de Janeiro,1.0,0.0,2
+ROMANIA,Rio de Janeiro,1.0,0.0,2
+GREECE,Rio de Janeiro,1.0,0.0,2
+ICELAND,Rio de Janeiro,1.0,0.0,2
+CROATIA,Rio de Janeiro,1.0,0.0,2
+SERBIA,Rio de Janeiro,1.0,0.0,2
+BULGARIA,Rio de Janeiro,1.0,0.0,2
+LUXEMBOURG,Rio de Janeiro,1.0,0.0,2
+LITHUANIA,Rio de Janeiro,1.0,0.0,2
+CYPRUS,Rio de Janeiro,1.0,0.0,2
+ESTONIA,Rio de Janeiro,1.0,0.0,2
+ALBANIA,Rio de Janeiro,1.0,0.0,2
+UKRAINE,Rio de Janeiro,1.0,0.0,2
+REUNION,Rio de Janeiro,1.0,0.0,2
+TURKEY,Rio de Janeiro,1.0,0.0,2
+ISRAEL,Rio de Janeiro,1.0,0.0,2
+JAPAN,Rio de Janeiro,1.0,0.0,2
+CHINA,Rio de Janeiro,1.0,0.0,2
+INDIA,Rio de Janeiro,1.0,0.0,2
+SOUTH KOREA,Rio de Janeiro,1.0,0.0,2
+TAIWAN,Rio de Janeiro,1.0,0.0,2
+UNITED ARAB EMIRATES,Rio de Janeiro,0.0,1.0,2
+HONG KONG,Rio de Janeiro,1.0,0.0,2
+MALAYSIA,Rio de Janeiro,1.0,0.0,2
+PHILIPPINES,Rio de Janeiro,1.0,0.0,2
+ARMENIA,Rio de Janeiro,1.0,0.0,2
+IRAQ,Rio de Janeiro,1.0,0.0,2
+INDONESIA,Rio de Janeiro,1.0,0.0,2
+THAILAND,Rio de Janeiro,1.0,0.0,2
+CAMBODIA,Rio de Janeiro,2.0,0.0,2
+QATAR,Rio de Janeiro,1.0,0.0,2
+EAST TIMOR,Rio de Janeiro,2.0,0.0,2
+LEBANON,Rio de Janeiro,1.0,0.0,2
+VIETNAM,Rio de Janeiro,1.0,0.0,2
+GEORGIA,Rio de Janeiro,1.0,0.0,2
+PAKISTAN,Rio de Janeiro,1.0,0.0,2
+SAUDI ARABIA,Rio de Janeiro,1.0,0.0,2
+SINGAPORE,Rio de Janeiro,1.0,0.0,2
+AUSTRALIA,Rio de Janeiro,1.0,0.0,2
+NEW ZEALAND,Rio de Janeiro,1.0,0.0,2
+AMERICAN SAMOA,Rio de Janeiro,2.0,0.0,2
+FRENCH POLYNESIA,Rio de Janeiro,2.0,0.0,2
+GHANA,Rio de Janeiro,1.0,0.0,2
+SOUTH AFRICA,Rio de Janeiro,1.0,0.0,2
+EGYPT,Rio de Janeiro,1.0,0.0,2
+KENYA,Rio de Janeiro,1.0,0.0,2
+MOROCCO,Rio de Janeiro,2.0,0.0,2
+CAMEROON,Rio de Janeiro,1.0,0.0,2
+SENEGAL,Rio de Janeiro,1.0,0.0,2
+CABO VERDE,Rio de Janeiro,1.0,0.0,2
+ALGERIA,Rio de Janeiro,1.0,0.0,2
+NIGERIA,Rio de Janeiro,1.0,0.0,2
+ZAMBIA,Rio de Janeiro,1.0,0.0,2
+MOZAMBIQUE,Rio de Janeiro,1.0,0.0,2
+UNITED STATES,Quito,0.9,0.1,1
+CANADA,Quito,1.0,0.0,1
+MEXICO,Quito,0.0,1.0,1
+BRAZIL,Quito,0.0,1.0,1
+CUBA,Quito,0.0,1.0,1
+CHILE,Quito,0.0,1.0,1
+COLOMBIA,Quito,0.0,1.0,1
+ARGENTINA,Quito,1.0,0.0,1
+PERU,Quito,0.0,1.0,1
+ECUADOR,Quito,0.0,1.0,1
+URUGUAY,Quito,1.0,0.0,1
+PUERTO RICO,Quito,1.0,0.0,1
+COSTA RICA,Quito,1.0,0.0,1
+GUATEMALA,Quito,1.0,0.0,1
+VENEZUELA,Quito,1.0,0.0,1
+BOLIVIA,Quito,1.0,0.0,1
+EL SALVADOR,Quito,0.0,1.0,1
+DOMINICAN REPUBLIC,Quito,1.0,0.0,1
+HONDURAS,Quito,1.0,0.0,1
+NICARAGUA,Quito,2.0,0.0,1
+PARAGUAY,Quito,1.0,0.0,1
+PANAMA,Quito,0.0,1.0,1
+JAMAICA,Quito,1.0,0.0,1
+TRINIDAD AND TOBAGO,Quito,1.0,0.0,1
+BARBADOS,Quito,1.0,0.0,1
+HAITI,Quito,1.0,0.0,1
+BAHAMAS,Quito,1.0,0.0,1
+CURACAO,Quito,1.0,0.0,1
+BELIZE,Quito,1.0,0.0,1
+MARTINIQUE,Quito,1.0,0.0,1
+VIRGIN ISLANDS (U.S.),Quito,1.0,0.0,1
+SURINAME,Quito,2.0,0.0,1
+FRENCH GUIANA,Quito,2.0,0.0,1
+BERMUDA,Quito,2.0,0.0,1
+UNITED KINGDOM,Quito,1.0,0.0,1
+SPAIN,Quito,0.0,1.0,1
+GERMANY,Quito,1.0,0.0,1
+FRANCE,Quito,1.0,0.0,1
+SWITZERLAND,Quito,1.0,0.0,1
+NETHERLANDS,Quito,0.0,1.0,1
+ITALY,Quito,1.0,0.0,1
+NORWAY,Quito,1.0,0.0,1
+BELGIUM,Quito,1.0,0.0,1
+PORTUGAL,Quito,1.0,0.0,1
+SWEDEN,Quito,1.0,0.0,1
+DENMARK,Quito,1.0,0.0,1
+IRELAND,Quito,1.0,0.0,1
+POLAND,Quito,1.0,0.0,1
+AUSTRIA,Quito,1.0,0.0,1
+FINLAND,Quito,1.0,0.0,1
+HUNGARY,Quito,1.0,0.0,1
+CZECH REPUBLIC,Quito,1.0,0.0,1
+RUSSIA,Quito,1.0,0.0,1
+ROMANIA,Quito,1.0,0.0,1
+GREECE,Quito,1.0,0.0,1
+ICELAND,Quito,1.0,0.0,1
+CROATIA,Quito,1.0,0.0,1
+SERBIA,Quito,1.0,0.0,1
+BULGARIA,Quito,1.0,0.0,1
+LUXEMBOURG,Quito,1.0,0.0,1
+LITHUANIA,Quito,2.0,0.0,1
+CYPRUS,Quito,1.0,0.0,1
+ESTONIA,Quito,1.0,0.0,1
+ALBANIA,Quito,2.0,0.0,1
+UKRAINE,Quito,1.0,0.0,1
+REUNION,Quito,2.0,0.0,1
+TURKEY,Quito,1.0,0.0,1
+ISRAEL,Quito,1.0,0.0,1
+JAPAN,Quito,1.0,0.0,1
+CHINA,Quito,1.0,0.0,1
+INDIA,Quito,1.0,0.0,1
+SOUTH KOREA,Quito,1.0,0.0,1
+TAIWAN,Quito,1.0,0.0,1
+UNITED ARAB EMIRATES,Quito,1.0,0.0,1
+HONG KONG,Quito,1.0,0.0,1
+MALAYSIA,Quito,1.0,0.0,1
+PHILIPPINES,Quito,2.0,0.0,1
+ARMENIA,Quito,2.0,0.0,1
+IRAQ,Quito,2.0,0.0,1
+INDONESIA,Quito,2.0,0.0,1
+THAILAND,Quito,1.0,0.0,1
+CAMBODIA,Quito,2.0,0.0,1
+QATAR,Quito,1.0,0.0,1
+EAST TIMOR,Quito,2.0,0.0,1
+LEBANON,Quito,2.0,0.0,1
+VIETNAM,Quito,2.0,0.0,1
+GEORGIA,Quito,1.0,0.0,1
+PAKISTAN,Quito,2.0,0.0,1
+SAUDI ARABIA,Quito,2.0,0.0,1
+SINGAPORE,Quito,1.0,0.0,1
+AUSTRALIA,Quito,1.0,0.0,1
+NEW ZEALAND,Quito,1.0,0.0,1
+AMERICAN SAMOA,Quito,2.0,0.0,1
+FRENCH POLYNESIA,Quito,2.0,0.0,1
+GHANA,Quito,1.0,0.0,1
+SOUTH AFRICA,Quito,1.0,0.0,1
+EGYPT,Quito,1.0,0.0,1
+KENYA,Quito,1.0,0.0,1
+MOROCCO,Quito,2.0,0.0,1
+CAMEROON,Quito,2.0,0.0,1
+SENEGAL,Quito,1.0,0.0,1
+CABO VERDE,Quito,2.0,0.0,1
+ALGERIA,Quito,1.0,0.0,1
+NIGERIA,Quito,2.0,0.0,1
+ZAMBIA,Quito,1.0,0.0,1
+MOZAMBIQUE,Quito,2.0,0.0,1
+UNITED STATES,Montevideo,1.0,0.1,1
+CANADA,Montevideo,1.0,0.0,1
+MEXICO,Montevideo,1.0,0.0,1
+BRAZIL,Montevideo,0.0,1.0,1
+CUBA,Montevideo,1.0,0.0,1
+CHILE,Montevideo,0.0,1.0,1
+COLOMBIA,Montevideo,1.0,0.0,1
+ARGENTINA,Montevideo,0.0,1.0,1
+PERU,Montevideo,0.0,1.0,1
+ECUADOR,Montevideo,1.0,0.0,1
+URUGUAY,Montevideo,0.0,1.0,1
+PUERTO RICO,Montevideo,1.0,0.0,1
+COSTA RICA,Montevideo,1.0,0.0,1
+GUATEMALA,Montevideo,1.0,0.0,1
+VENEZUELA,Montevideo,1.0,0.0,1
+BOLIVIA,Montevideo,1.0,0.0,1
+EL SALVADOR,Montevideo,1.0,0.0,1
+DOMINICAN REPUBLIC,Montevideo,1.0,0.0,1
+HONDURAS,Montevideo,1.0,0.0,1
+NICARAGUA,Montevideo,2.0,0.0,1
+PARAGUAY,Montevideo,0.0,1.0,1
+PANAMA,Montevideo,0.0,1.0,1
+JAMAICA,Montevideo,1.0,0.0,1
+TRINIDAD AND TOBAGO,Montevideo,1.0,0.0,1
+BARBADOS,Montevideo,1.0,0.0,1
+HAITI,Montevideo,1.0,0.0,1
+BAHAMAS,Montevideo,1.0,0.0,1
+CURACAO,Montevideo,1.0,0.0,1
+BELIZE,Montevideo,1.0,0.0,1
+MARTINIQUE,Montevideo,1.0,0.0,1
+VIRGIN ISLANDS (U.S.),Montevideo,1.0,0.0,1
+SURINAME,Montevideo,2.0,0.0,1
+FRENCH GUIANA,Montevideo,2.0,0.0,1
+BERMUDA,Montevideo,2.0,0.0,1
+UNITED KINGDOM,Montevideo,1.0,0.0,1
+SPAIN,Montevideo,0.0,1.0,1
+GERMANY,Montevideo,1.0,0.0,1
+FRANCE,Montevideo,1.0,0.0,1
+SWITZERLAND,Montevideo,1.0,0.0,1
+NETHERLANDS,Montevideo,1.0,0.0,1
+ITALY,Montevideo,1.0,0.0,1
+NORWAY,Montevideo,1.0,0.0,1
+BELGIUM,Montevideo,1.0,0.0,1
+PORTUGAL,Montevideo,1.0,0.0,1
+SWEDEN,Montevideo,1.0,0.0,1
+DENMARK,Montevideo,1.0,0.0,1
+IRELAND,Montevideo,1.0,0.0,1
+POLAND,Montevideo,1.0,0.0,1
+AUSTRIA,Montevideo,1.0,0.0,1
+FINLAND,Montevideo,1.0,0.0,1
+HUNGARY,Montevideo,1.0,0.0,1
+CZECH REPUBLIC,Montevideo,1.0,0.0,1
+RUSSIA,Montevideo,1.0,0.0,1
+ROMANIA,Montevideo,1.0,0.0,1
+GREECE,Montevideo,1.0,0.0,1
+ICELAND,Montevideo,2.0,0.0,1
+CROATIA,Montevideo,2.0,0.0,1
+SERBIA,Montevideo,2.0,0.0,1
+BULGARIA,Montevideo,1.0,0.0,1
+LUXEMBOURG,Montevideo,1.0,0.0,1
+LITHUANIA,Montevideo,2.0,0.0,1
+CYPRUS,Montevideo,2.0,0.0,1
+ESTONIA,Montevideo,2.0,0.0,1
+ALBANIA,Montevideo,2.0,0.0,1
+UKRAINE,Montevideo,1.0,0.0,1
+REUNION,Montevideo,2.0,0.0,1
+TURKEY,Montevideo,1.0,0.0,1
+ISRAEL,Montevideo,1.0,0.0,1
+JAPAN,Montevideo,2.0,0.0,1
+CHINA,Montevideo,1.0,0.0,1
+INDIA,Montevideo,2.0,0.0,1
+SOUTH KOREA,Montevideo,1.0,0.0,1
+TAIWAN,Montevideo,2.0,0.0,1
+UNITED ARAB EMIRATES,Montevideo,1.0,0.0,1
+HONG KONG,Montevideo,2.0,0.0,1
+MALAYSIA,Montevideo,2.0,0.0,1
+PHILIPPINES,Montevideo,2.0,0.0,1
+ARMENIA,Montevideo,2.0,0.0,1
+IRAQ,Montevideo,2.0,0.0,1
+INDONESIA,Montevideo,2.0,0.0,1
+THAILAND,Montevideo,1.0,0.0,1
+CAMBODIA,Montevideo,2.0,0.0,1
+QATAR,Montevideo,1.0,0.0,1
+EAST TIMOR,Montevideo,2.0,0.0,1
+LEBANON,Montevideo,2.0,0.0,1
+VIETNAM,Montevideo,2.0,0.0,1
+GEORGIA,Montevideo,2.0,0.0,1
+PAKISTAN,Montevideo,2.0,0.0,1
+SAUDI ARABIA,Montevideo,2.0,0.0,1
+SINGAPORE,Montevideo,2.0,0.0,1
+AUSTRALIA,Montevideo,1.0,0.0,1
+NEW ZEALAND,Montevideo,1.0,0.0,1
+AMERICAN SAMOA,Montevideo,2.0,0.0,1
+FRENCH POLYNESIA,Montevideo,2.0,0.0,1
+GHANA,Montevideo,1.0,0.0,1
+SOUTH AFRICA,Montevideo,2.0,0.0,1
+EGYPT,Montevideo,1.0,0.0,1
+KENYA,Montevideo,2.0,0.0,1
+MOROCCO,Montevideo,2.0,0.0,1
+CAMEROON,Montevideo,2.0,0.0,1
+SENEGAL,Montevideo,1.0,0.0,1
+CABO VERDE,Montevideo,2.0,0.0,1
+ALGERIA,Montevideo,1.0,0.0,1
+NIGERIA,Montevideo,2.0,0.0,1
+ZAMBIA,Montevideo,2.0,0.0,1
+MOZAMBIQUE,Montevideo,2.0,0.0,1
+UNITED STATES,San Juan,0.1,0.9,1
+CANADA,San Juan,0.0,1.0,1
+MEXICO,San Juan,1.0,0.0,1
+BRAZIL,San Juan,1.0,0.0,1
+CUBA,San Juan,1.0,0.0,1
+CHILE,San Juan,1.0,0.0,1
+COLOMBIA,San Juan,0.0,1.0,1
+ARGENTINA,San Juan,1.0,0.0,1
+PERU,San Juan,1.0,0.0,1
+ECUADOR,San Juan,1.0,0.0,1
+URUGUAY,San Juan,1.0,0.0,1
+PUERTO RICO,San Juan,0.0,1.0,1
+COSTA RICA,San Juan,1.0,0.0,1
+GUATEMALA,San Juan,1.0,0.0,1
+VENEZUELA,San Juan,0.0,1.0,1
+BOLIVIA,San Juan,1.0,0.0,1
+EL SALVADOR,San Juan,1.0,0.0,1
+DOMINICAN REPUBLIC,San Juan,0.0,1.0,1
+HONDURAS,San Juan,1.0,0.0,1
+NICARAGUA,San Juan,2.0,0.0,1
+PARAGUAY,San Juan,1.0,0.0,1
+PANAMA,San Juan,0.0,1.0,1
+JAMAICA,San Juan,1.0,0.0,1
+TRINIDAD AND TOBAGO,San Juan,1.0,0.0,1
+BARBADOS,San Juan,1.0,0.0,1
+HAITI,San Juan,1.0,0.0,1
+BAHAMAS,San Juan,1.0,0.0,1
+CURACAO,San Juan,1.0,0.0,1
+BELIZE,San Juan,1.0,0.0,1
+MARTINIQUE,San Juan,0.0,1.0,1
+VIRGIN ISLANDS (U.S.),San Juan,0.0,1.0,1
+SURINAME,San Juan,2.0,0.0,1
+FRENCH GUIANA,San Juan,2.0,0.0,1
+BERMUDA,San Juan,2.0,0.0,1
+UNITED KINGDOM,San Juan,1.0,0.0,1
+SPAIN,San Juan,1.0,0.0,1
+GERMANY,San Juan,1.0,0.0,1
+FRANCE,San Juan,1.0,0.0,1
+SWITZERLAND,San Juan,1.0,0.0,1
+NETHERLANDS,San Juan,1.0,0.0,1
+ITALY,San Juan,1.0,0.0,1
+NORWAY,San Juan,1.0,0.0,1
+BELGIUM,San Juan,1.0,0.0,1
+PORTUGAL,San Juan,1.0,0.0,1
+SWEDEN,San Juan,1.0,0.0,1
+DENMARK,San Juan,1.0,0.0,1
+IRELAND,San Juan,1.0,0.0,1
+POLAND,San Juan,1.0,0.0,1
+AUSTRIA,San Juan,1.0,0.0,1
+FINLAND,San Juan,1.0,0.0,1
+HUNGARY,San Juan,1.0,0.0,1
+CZECH REPUBLIC,San Juan,1.0,0.0,1
+RUSSIA,San Juan,1.0,0.0,1
+ROMANIA,San Juan,1.0,0.0,1
+GREECE,San Juan,1.0,0.0,1
+ICELAND,San Juan,1.0,0.0,1
+CROATIA,San Juan,1.0,0.0,1
+SERBIA,San Juan,1.0,0.0,1
+BULGARIA,San Juan,1.0,0.0,1
+LUXEMBOURG,San Juan,1.0,0.0,1
+LITHUANIA,San Juan,1.0,0.0,1
+CYPRUS,San Juan,1.0,0.0,1
+ESTONIA,San Juan,1.0,0.0,1
+ALBANIA,San Juan,1.0,0.0,1
+UKRAINE,San Juan,1.0,0.0,1
+REUNION,San Juan,2.0,0.0,1
+TURKEY,San Juan,1.0,0.0,1
+ISRAEL,San Juan,1.0,0.0,1
+JAPAN,San Juan,1.0,0.0,1
+CHINA,San Juan,1.0,0.0,1
+INDIA,San Juan,1.0,0.0,1
+SOUTH KOREA,San Juan,1.0,0.0,1
+TAIWAN,San Juan,1.0,0.0,1
+UNITED ARAB EMIRATES,San Juan,1.0,0.0,1
+HONG KONG,San Juan,1.0,0.0,1
+MALAYSIA,San Juan,1.0,0.0,1
+PHILIPPINES,San Juan,2.0,0.0,1
+ARMENIA,San Juan,2.0,0.0,1
+IRAQ,San Juan,2.0,0.0,1
+INDONESIA,San Juan,2.0,0.0,1
+THAILAND,San Juan,1.0,0.0,1
+CAMBODIA,San Juan,2.0,0.0,1
+QATAR,San Juan,1.0,0.0,1
+EAST TIMOR,San Juan,2.0,0.0,1
+LEBANON,San Juan,1.0,0.0,1
+VIETNAM,San Juan,1.0,0.0,1
+GEORGIA,San Juan,2.0,0.0,1
+PAKISTAN,San Juan,1.0,0.0,1
+SAUDI ARABIA,San Juan,1.0,0.0,1
+SINGAPORE,San Juan,1.0,0.0,1
+AUSTRALIA,San Juan,1.0,0.0,1
+NEW ZEALAND,San Juan,2.0,0.0,1
+AMERICAN SAMOA,San Juan,2.0,0.0,1
+FRENCH POLYNESIA,San Juan,2.0,0.0,1
+GHANA,San Juan,1.0,0.0,1
+SOUTH AFRICA,San Juan,2.0,0.0,1
+EGYPT,San Juan,1.0,0.0,1
+KENYA,San Juan,1.0,0.0,1
+MOROCCO,San Juan,2.0,0.0,1
+CAMEROON,San Juan,2.0,0.0,1
+SENEGAL,San Juan,1.0,0.0,1
+CABO VERDE,San Juan,1.0,0.0,1
+ALGERIA,San Juan,1.0,0.0,1
+NIGERIA,San Juan,1.0,0.0,1
+ZAMBIA,San Juan,2.0,0.0,1
+MOZAMBIQUE,San Juan,2.0,0.0,1
+UNITED STATES,Cartagena,3.0,0.0,0
+CANADA,Cartagena,3.0,0.0,0
+MEXICO,Cartagena,3.0,0.0,0
+BRAZIL,Cartagena,3.0,0.0,0
+CUBA,Cartagena,3.0,0.0,0
+CHILE,Cartagena,3.0,0.0,0
+COLOMBIA,Cartagena,3.0,0.0,0
+ARGENTINA,Cartagena,3.0,0.0,0
+PERU,Cartagena,3.0,0.0,0
+ECUADOR,Cartagena,3.0,0.0,0
+URUGUAY,Cartagena,3.0,0.0,0
+PUERTO RICO,Cartagena,3.0,0.0,0
+COSTA RICA,Cartagena,3.0,0.0,0
+GUATEMALA,Cartagena,3.0,0.0,0
+VENEZUELA,Cartagena,3.0,0.0,0
+BOLIVIA,Cartagena,3.0,0.0,0
+EL SALVADOR,Cartagena,3.0,0.0,0
+DOMINICAN REPUBLIC,Cartagena,3.0,0.0,0
+HONDURAS,Cartagena,3.0,0.0,0
+NICARAGUA,Cartagena,2.0,0.0,0
+PARAGUAY,Cartagena,3.0,0.0,0
+PANAMA,Cartagena,3.0,0.0,0
+JAMAICA,Cartagena,3.0,0.0,0
+TRINIDAD AND TOBAGO,Cartagena,3.0,0.0,0
+BARBADOS,Cartagena,3.0,0.0,0
+HAITI,Cartagena,3.0,0.0,0
+BAHAMAS,Cartagena,3.0,0.0,0
+CURACAO,Cartagena,3.0,0.0,0
+BELIZE,Cartagena,3.0,0.0,0
+MARTINIQUE,Cartagena,3.0,0.0,0
+VIRGIN ISLANDS (U.S.),Cartagena,3.0,0.0,0
+SURINAME,Cartagena,2.0,0.0,0
+FRENCH GUIANA,Cartagena,2.0,0.0,0
+BERMUDA,Cartagena,2.0,0.0,0
+UNITED KINGDOM,Cartagena,3.0,0.0,0
+SPAIN,Cartagena,3.0,0.0,0
+GERMANY,Cartagena,3.0,0.0,0
+FRANCE,Cartagena,3.0,0.0,0
+SWITZERLAND,Cartagena,3.0,0.0,0
+NETHERLANDS,Cartagena,3.0,0.0,0
+ITALY,Cartagena,3.0,0.0,0
+NORWAY,Cartagena,3.0,0.0,0
+BELGIUM,Cartagena,3.0,0.0,0
+PORTUGAL,Cartagena,3.0,0.0,0
+SWEDEN,Cartagena,3.0,0.0,0
+DENMARK,Cartagena,3.0,0.0,0
+IRELAND,Cartagena,3.0,0.0,0
+POLAND,Cartagena,3.0,0.0,0
+AUSTRIA,Cartagena,3.0,0.0,0
+FINLAND,Cartagena,3.0,0.0,0
+HUNGARY,Cartagena,3.0,0.0,0
+CZECH REPUBLIC,Cartagena,3.0,0.0,0
+RUSSIA,Cartagena,3.0,0.0,0
+ROMANIA,Cartagena,3.0,0.0,0
+GREECE,Cartagena,3.0,0.0,0
+ICELAND,Cartagena,3.0,0.0,0
+CROATIA,Cartagena,3.0,0.0,0
+SERBIA,Cartagena,3.0,0.0,0
+BULGARIA,Cartagena,3.0,0.0,0
+LUXEMBOURG,Cartagena,3.0,0.0,0
+LITHUANIA,Cartagena,3.0,0.0,0
+CYPRUS,Cartagena,3.0,0.0,0
+ESTONIA,Cartagena,3.0,0.0,0
+ALBANIA,Cartagena,3.0,0.0,0
+UKRAINE,Cartagena,3.0,0.0,0
+REUNION,Cartagena,3.0,0.0,0
+TURKEY,Cartagena,3.0,0.0,0
+ISRAEL,Cartagena,3.0,0.0,0
+JAPAN,Cartagena,3.0,0.0,0
+CHINA,Cartagena,3.0,0.0,0
+INDIA,Cartagena,3.0,0.0,0
+SOUTH KOREA,Cartagena,3.0,0.0,0
+TAIWAN,Cartagena,3.0,0.0,0
+UNITED ARAB EMIRATES,Cartagena,3.0,0.0,0
+HONG KONG,Cartagena,3.0,0.0,0
+MALAYSIA,Cartagena,3.0,0.0,0
+PHILIPPINES,Cartagena,3.0,0.0,0
+ARMENIA,Cartagena,3.0,0.0,0
+IRAQ,Cartagena,3.0,0.0,0
+INDONESIA,Cartagena,3.0,0.0,0
+THAILAND,Cartagena,3.0,0.0,0
+CAMBODIA,Cartagena,3.0,0.0,0
+QATAR,Cartagena,3.0,0.0,0
+EAST TIMOR,Cartagena,2.0,0.0,0
+LEBANON,Cartagena,3.0,0.0,0
+VIETNAM,Cartagena,3.0,0.0,0
+GEORGIA,Cartagena,3.0,0.0,0
+PAKISTAN,Cartagena,3.0,0.0,0
+SAUDI ARABIA,Cartagena,3.0,0.0,0
+SINGAPORE,Cartagena,3.0,0.0,0
+AUSTRALIA,Cartagena,3.0,0.0,0
+NEW ZEALAND,Cartagena,3.0,0.0,0
+AMERICAN SAMOA,Cartagena,2.0,0.0,0
+FRENCH POLYNESIA,Cartagena,3.0,0.0,0
+GHANA,Cartagena,3.0,0.0,0
+SOUTH AFRICA,Cartagena,3.0,0.0,0
+EGYPT,Cartagena,3.0,0.0,0
+KENYA,Cartagena,3.0,0.0,0
+MOROCCO,Cartagena,2.0,0.0,0
+CAMEROON,Cartagena,3.0,0.0,0
+SENEGAL,Cartagena,3.0,0.0,0
+CABO VERDE,Cartagena,3.0,0.0,0
+ALGERIA,Cartagena,3.0,0.0,0
+NIGERIA,Cartagena,3.0,0.0,0
+ZAMBIA,Cartagena,3.0,0.0,0
+MOZAMBIQUE,Cartagena,3.0,0.0,0
+UNITED STATES,London,0.0,1.0,6
+CANADA,London,0.0,1.0,6
+MEXICO,London,0.0,1.0,6
+BRAZIL,London,0.0,1.0,6
+CUBA,London,0.0,1.0,6
+CHILE,London,1.0,0.0,6
+COLOMBIA,London,1.0,0.0,6
+ARGENTINA,London,0.0,1.0,6
+PERU,London,1.0,0.0,6
+ECUADOR,London,1.0,0.0,6
+URUGUAY,London,1.0,0.0,6
+PUERTO RICO,London,1.0,0.0,6
+COSTA RICA,London,1.0,0.0,6
+GUATEMALA,London,1.0,0.0,6
+VENEZUELA,London,1.0,0.0,6
+BOLIVIA,London,1.0,0.0,6
+EL SALVADOR,London,1.0,0.0,6
+DOMINICAN REPUBLIC,London,1.0,0.0,6
+HONDURAS,London,1.0,0.0,6
+NICARAGUA,London,2.0,0.0,6
+PARAGUAY,London,1.0,0.0,6
+PANAMA,London,1.0,0.0,6
+JAMAICA,London,0.0,1.0,6
+TRINIDAD AND TOBAGO,London,0.0,1.0,6
+BARBADOS,London,0.0,1.0,6
+HAITI,London,1.0,0.0,6
+BAHAMAS,London,0.0,1.0,6
+CURACAO,London,1.0,0.0,6
+BELIZE,London,1.0,0.0,6
+MARTINIQUE,London,1.0,0.0,6
+VIRGIN ISLANDS (U.S.),London,1.0,0.0,6
+SURINAME,London,2.0,0.0,6
+FRENCH GUIANA,London,2.0,0.0,6
+BERMUDA,London,2.0,0.0,6
+UNITED KINGDOM,London,0.0,1.0,6
+SPAIN,London,0.0,1.0,6
+GERMANY,London,0.0,1.0,6
+FRANCE,London,0.0,1.0,6
+SWITZERLAND,London,0.0,1.0,6
+NETHERLANDS,London,0.0,1.0,6
+ITALY,London,0.0,1.0,6
+NORWAY,London,0.0,1.0,6
+BELGIUM,London,0.0,1.0,6
+PORTUGAL,London,0.0,1.0,6
+SWEDEN,London,0.0,1.0,6
+DENMARK,London,0.0,1.0,6
+IRELAND,London,0.0,1.0,6
+POLAND,London,0.0,1.0,6
+AUSTRIA,London,0.0,1.0,6
+FINLAND,London,0.0,1.0,6
+HUNGARY,London,0.0,1.0,6
+CZECH REPUBLIC,London,0.0,1.0,6
+RUSSIA,London,0.0,1.0,6
+ROMANIA,London,0.0,1.0,6
+GREECE,London,0.0,1.0,6
+ICELAND,London,0.0,1.0,6
+CROATIA,London,0.0,1.0,6
+SERBIA,London,0.0,1.0,6
+BULGARIA,London,0.0,1.0,6
+LUXEMBOURG,London,0.0,1.0,6
+LITHUANIA,London,0.0,1.0,6
+CYPRUS,London,0.0,1.0,6
+ESTONIA,London,0.0,1.0,6
+ALBANIA,London,0.0,1.0,6
+UKRAINE,London,0.0,1.0,6
+REUNION,London,1.0,0.0,6
+TURKEY,London,0.0,1.0,6
+ISRAEL,London,0.0,1.0,6
+JAPAN,London,0.0,1.0,6
+CHINA,London,0.0,1.0,6
+INDIA,London,0.0,1.0,6
+SOUTH KOREA,London,0.0,1.0,6
+TAIWAN,London,1.0,0.0,6
+UNITED ARAB EMIRATES,London,0.0,1.0,6
+HONG KONG,London,0.0,1.0,6
+MALAYSIA,London,0.0,1.0,6
+PHILIPPINES,London,0.0,1.0,6
+ARMENIA,London,1.0,0.0,6
+IRAQ,London,1.0,0.0,6
+INDONESIA,London,1.0,0.0,6
+THAILAND,London,0.0,1.0,6
+CAMBODIA,London,1.0,0.0,6
+QATAR,London,0.0,1.0,6
+EAST TIMOR,London,2.0,0.0,6
+LEBANON,London,0.0,1.0,6
+VIETNAM,London,1.0,0.0,6
+GEORGIA,London,1.0,0.0,6
+PAKISTAN,London,0.0,1.0,6
+SAUDI ARABIA,London,0.0,1.0,6
+SINGAPORE,London,0.0,1.0,6
+AUSTRALIA,London,1.0,0.0,6
+NEW ZEALAND,London,1.0,0.0,6
+AMERICAN SAMOA,London,2.0,0.0,6
+FRENCH POLYNESIA,London,1.0,0.0,6
+GHANA,London,0.0,1.0,6
+SOUTH AFRICA,London,0.0,1.0,6
+EGYPT,London,0.0,1.0,6
+KENYA,London,0.0,1.0,6
+MOROCCO,London,2.0,0.0,6
+CAMEROON,London,1.0,0.0,6
+SENEGAL,London,1.0,0.0,6
+CABO VERDE,London,1.0,0.0,6
+ALGERIA,London,0.0,1.0,6
+NIGERIA,London,0.0,1.0,6
+ZAMBIA,London,1.0,0.0,6
+MOZAMBIQUE,London,1.0,0.0,6
+UNITED STATES,Amsterdam,0.1,0.9,2
+CANADA,Amsterdam,0.0,1.0,2
+MEXICO,Amsterdam,0.0,1.0,2
+BRAZIL,Amsterdam,0.0,1.0,2
+CUBA,Amsterdam,0.0,1.0,2
+CHILE,Amsterdam,1.0,0.0,2
+COLOMBIA,Amsterdam,1.0,0.0,2
+ARGENTINA,Amsterdam,0.0,1.0,2
+PERU,Amsterdam,0.0,1.0,2
+ECUADOR,Amsterdam,0.0,1.0,2
+URUGUAY,Amsterdam,1.0,0.0,2
+PUERTO RICO,Amsterdam,1.0,0.0,2
+COSTA RICA,Amsterdam,1.0,0.0,2
+GUATEMALA,Amsterdam,1.0,0.0,2
+VENEZUELA,Amsterdam,1.0,0.0,2
+BOLIVIA,Amsterdam,1.0,0.0,2
+EL SALVADOR,Amsterdam,1.0,0.0,2
+DOMINICAN REPUBLIC,Amsterdam,1.0,0.0,2
+HONDURAS,Amsterdam,1.0,0.0,2
+NICARAGUA,Amsterdam,2.0,0.0,2
+PARAGUAY,Amsterdam,1.0,0.0,2
+PANAMA,Amsterdam,0.0,1.0,2
+JAMAICA,Amsterdam,1.0,0.0,2
+TRINIDAD AND TOBAGO,Amsterdam,1.0,0.0,2
+BARBADOS,Amsterdam,1.0,0.0,2
+HAITI,Amsterdam,1.0,0.0,2
+BAHAMAS,Amsterdam,1.0,0.0,2
+CURACAO,Amsterdam,0.0,1.0,2
+BELIZE,Amsterdam,1.0,0.0,2
+MARTINIQUE,Amsterdam,1.0,0.0,2
+VIRGIN ISLANDS (U.S.),Amsterdam,1.0,0.0,2
+SURINAME,Amsterdam,2.0,0.0,2
+FRENCH GUIANA,Amsterdam,2.0,0.0,2
+BERMUDA,Amsterdam,2.0,0.0,2
+UNITED KINGDOM,Amsterdam,0.0,1.0,2
+SPAIN,Amsterdam,0.0,1.0,2
+GERMANY,Amsterdam,0.0,1.0,2
+FRANCE,Amsterdam,0.0,1.0,2
+SWITZERLAND,Amsterdam,0.0,1.0,2
+NETHERLANDS,Amsterdam,0.0,1.0,2
+ITALY,Amsterdam,0.0,1.0,2
+NORWAY,Amsterdam,0.0,1.0,2
+BELGIUM,Amsterdam,0.0,1.0,2
+PORTUGAL,Amsterdam,0.0,1.0,2
+SWEDEN,Amsterdam,0.0,1.0,2
+DENMARK,Amsterdam,0.0,1.0,2
+IRELAND,Amsterdam,0.0,1.0,2
+POLAND,Amsterdam,0.0,1.0,2
+AUSTRIA,Amsterdam,0.0,1.0,2
+FINLAND,Amsterdam,0.0,1.0,2
+HUNGARY,Amsterdam,0.0,1.0,2
+CZECH REPUBLIC,Amsterdam,0.0,1.0,2
+RUSSIA,Amsterdam,0.0,1.0,2
+ROMANIA,Amsterdam,0.0,1.0,2
+GREECE,Amsterdam,0.0,1.0,2
+ICELAND,Amsterdam,0.0,1.0,2
+CROATIA,Amsterdam,0.0,1.0,2
+SERBIA,Amsterdam,0.0,1.0,2
+BULGARIA,Amsterdam,0.0,1.0,2
+LUXEMBOURG,Amsterdam,0.0,1.0,2
+LITHUANIA,Amsterdam,1.0,0.0,2
+CYPRUS,Amsterdam,0.0,1.0,2
+ESTONIA,Amsterdam,0.0,1.0,2
+ALBANIA,Amsterdam,1.0,0.0,2
+UKRAINE,Amsterdam,0.0,1.0,2
+REUNION,Amsterdam,1.0,0.0,2
+TURKEY,Amsterdam,0.0,1.0,2
+ISRAEL,Amsterdam,0.0,1.0,2
+JAPAN,Amsterdam,0.0,1.0,2
+CHINA,Amsterdam,0.0,1.0,2
+INDIA,Amsterdam,0.0,1.0,2
+SOUTH KOREA,Amsterdam,0.0,1.0,2
+TAIWAN,Amsterdam,0.0,1.0,2
+UNITED ARAB EMIRATES,Amsterdam,0.0,1.0,2
+HONG KONG,Amsterdam,0.0,1.0,2
+MALAYSIA,Amsterdam,0.0,1.0,2
+PHILIPPINES,Amsterdam,1.0,0.0,2
+ARMENIA,Amsterdam,1.0,0.0,2
+IRAQ,Amsterdam,1.0,0.0,2
+INDONESIA,Amsterdam,1.0,0.0,2
+THAILAND,Amsterdam,0.0,1.0,2
+CAMBODIA,Amsterdam,1.0,0.0,2
+QATAR,Amsterdam,0.0,1.0,2
+EAST TIMOR,Amsterdam,2.0,0.0,2
+LEBANON,Amsterdam,1.0,0.0,2
+VIETNAM,Amsterdam,1.0,0.0,2
+GEORGIA,Amsterdam,0.0,1.0,2
+PAKISTAN,Amsterdam,1.0,0.0,2
+SAUDI ARABIA,Amsterdam,1.0,0.0,2
+SINGAPORE,Amsterdam,0.0,1.0,2
+AUSTRALIA,Amsterdam,1.0,0.0,2
+NEW ZEALAND,Amsterdam,1.0,0.0,2
+AMERICAN SAMOA,Amsterdam,2.0,0.0,2
+FRENCH POLYNESIA,Amsterdam,1.0,0.0,2
+GHANA,Amsterdam,0.0,1.0,2
+SOUTH AFRICA,Amsterdam,0.0,1.0,2
+EGYPT,Amsterdam,0.0,1.0,2
+KENYA,Amsterdam,0.0,1.0,2
+MOROCCO,Amsterdam,2.0,0.0,2
+CAMEROON,Amsterdam,1.0,0.0,2
+SENEGAL,Amsterdam,1.0,0.0,2
+CABO VERDE,Amsterdam,1.0,0.0,2
+ALGERIA,Amsterdam,1.0,0.0,2
+NIGERIA,Amsterdam,1.0,0.0,2
+ZAMBIA,Amsterdam,0.0,1.0,2
+MOZAMBIQUE,Amsterdam,1.0,0.0,2

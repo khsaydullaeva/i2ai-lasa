@@ -1,0 +1,32 @@
+city,hotel_4star_usd,hotel_budget_usd,per_diem_usd,safety_index,airport_hub_tier
+Lima,140,70,45,32,2
+Barcelona,240,110,70,50,3
+Boston,330,180,90,56,3
+Guadalajara,120,55,35,40,2
+Vancouver,300,160,80,55,2
+Bogota,125,60,40,35,3
+San Francisco,310,170,95,40,3
+Paris,270,130,75,42,3
+Mexico City,165,75,45,34,3
+Santiago,150,75,50,38,2
+Salvador,105,50,35,25,1
+Madrid,210,100,65,68,3
+Berlin,160,85,60,50,2
+Rome,230,110,65,49,2
+Lisbon,195,95,55,70,2
+Athens,175,85,50,53,2
+New York City,340,190,95,50,3
+Washington DC,270,150,85,42,3
+Miami,270,150,80,52,3
+Chicago,250,130,80,45,3
+Toronto,260,140,70,56,3
+Montreal,225,120,65,66,2
+Buenos Aires,140,65,40,37,2
+Sao Paulo,145,65,45,31,3
+Rio de Janeiro,165,75,45,24,2
+Quito,110,50,35,35,2
+Montevideo,135,70,45,44,1
+San Juan,260,140,60,42,2
+Cartagena,150,70,40,40,1
+London,300,150,90,48,3
+Amsterdam,260,130,75,60,3

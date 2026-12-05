@@ -1,0 +1,27 @@
+# Client data (LASA) - never commit, not even aggregates
+data/private/
+data/raw/
+data/processed/*.csv
+data/export/
+*.xlsx
+*.xls
+*.pptx
+*.pdf
+*.docx
+*.zip
+models/*.joblib
+
+# Secrets and local environment
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+
+# Generated from client data - keep out of the public repo
+models/*.json
+eval/guardrail_comparison.json
+eval/guardrail_natural.json

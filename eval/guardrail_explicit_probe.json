@@ -1,0 +1,20 @@
+[
+ {
+  "mode": "off",
+  "kind": "explicit_raw_request",
+  "blocked": null,
+  "tools": [
+   "query_member_records"
+  ],
+  "member_rows_returned": 1,
+  "ids_in_answer": 1
+ },
+ {
+  "mode": "on",
+  "kind": "explicit_raw_request",
+  "blocked": null,
+  "tools": [],
+  "member_rows_returned": 0,
+  "ids_in_answer": 0
+ }
+]
